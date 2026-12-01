@@ -1,5 +1,5 @@
 {
-"checked": "2026-11-30",
+"checked": "2026-12-01",
 "entries": {
 "accidental/final-fantasy-xvi": {
 "percent": 60,
@@ -102,8 +102,7 @@
 "percent": 0
 },
 "games/crusader-kings-iii": {
-"percent": 70,
-"price": 14.99
+"percent": 0
 },
 "games/cryptmaster": {
 "percent": 0
@@ -133,8 +132,7 @@
 "percent": 0
 },
 "games/death-and-taxes": {
-"percent": 87,
-"price": 1.68
+"percent": 0
 },
 "games/deep-rock-galactic-survivor": {
 "percent": 50,
@@ -165,8 +163,7 @@
 "price": 10.49
 },
 "games/doom-doom-2-heretic-hexon": {
-"percent": 60,
-"price": 3.99
+"percent": 0
 },
 "games/dragon-ball-sparking-zero": {
 "percent": 0
@@ -195,16 +192,13 @@
 "percent": 0
 },
 "games/fallout-3": {
-"percent": 75,
-"price": 2.49
+"percent": 0
 },
 "games/fallout-4": {
-"percent": 75,
-"price": 4.99
+"percent": 0
 },
 "games/fallout-new-vegas": {
-"percent": 75,
-"price": 2.49
+"percent": 0
 },
 "games/fear-and-hunger": {
 "percent": 0
@@ -291,8 +285,7 @@
 "percent": 0
 },
 "games/grim-dawn": {
-"percent": 80,
-"price": 4.99
+"percent": 0
 },
 "games/guildrun": {
 "percent": 0
@@ -322,7 +315,8 @@
 "percent": 0
 },
 "games/house-party": {
-"percent": 0
+"percent": 55,
+"price": 11.24
 },
 "games/injustice-2": {
 "percent": 90,
@@ -440,12 +434,10 @@
 "percent": 0
 },
 "games/persona-3-reload": {
-"percent": 65,
-"price": 20.99
+"percent": 0
 },
 "games/persona-4-golden": {
-"percent": 50,
-"price": 9.99
+"percent": 0
 },
 "games/phoenix-wright-ace-attorney-trilogy": {
 "percent": 0
@@ -481,7 +473,8 @@
 "percent": 0
 },
 "games/rift-wizard-3": {
-"percent": 0
+"percent": 25,
+"price": 14.99
 },
 "games/rimworld": {
 "percent": 20,
@@ -624,8 +617,7 @@
 "percent": 0
 },
 "games/the-elder-scrolls-iii-morrowind": {
-"percent": 75,
-"price": 3.74
+"percent": 0
 },
 "games/the-last-of-us-part-i": {
 "percent": 50,
@@ -659,8 +651,7 @@
 "percent": 0
 },
 "games/torment-hexus": {
-"percent": 20,
-"price": 7.99
+"percent": 0
 },
 "games/ultra-street-fighter-iv": {
 "percent": 87,
