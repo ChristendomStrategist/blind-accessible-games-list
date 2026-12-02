@@ -1,13 +1,12 @@
 {
-"checked": "2026-12-01",
+"checked": "2026-12-02",
 "entries": {
 "accidental/final-fantasy-xvi": {
 "percent": 60,
 "price": 19.99
 },
 "accidental/ninja-gaiden-3": {
-"percent": 50,
-"price": 19.99
+"percent": 0
 },
 "accidental/ninja-gaiden-4": {
 "percent": 50,
@@ -272,8 +271,7 @@
 "percent": 0
 },
 "games/god-of-war-ragnarok": {
-"percent": 33,
-"price": 40.19
+"percent": 0
 },
 "games/grand-theft-auto-v-legacy": {
 "percent": 0
@@ -295,12 +293,10 @@
 "price": 1.49
 },
 "games/hades": {
-"percent": 75,
-"price": 6.24
+"percent": 0
 },
 "games/hades-ii": {
-"percent": 30,
-"price": 20.99
+"percent": 0
 },
 "games/hand-of-fate": {
 "percent": 0
@@ -547,8 +543,7 @@
 "percent": 0
 },
 "games/spiderman-2": {
-"percent": 33,
-"price": 40.19
+"percent": 0
 },
 "games/stacklands": {
 "percent": 50,
@@ -601,8 +596,7 @@
 "percent": 0
 },
 "games/tekken-8": {
-"percent": 45,
-"price": 27.49
+"percent": 0
 },
 "games/terraria": {
 "percent": 0
@@ -620,12 +614,10 @@
 "percent": 0
 },
 "games/the-last-of-us-part-i": {
-"percent": 50,
-"price": 29.99
+"percent": 0
 },
 "games/the-last-of-us-part-ii": {
-"percent": 33,
-"price": 33.49
+"percent": 0
 },
 "games/the-life-and-suffering-of-prince-jerian": {
 "percent": 0
@@ -664,8 +656,7 @@
 "percent": 0
 },
 "games/until-dawn": {
-"percent": 50,
-"price": 29.99
+"percent": 0
 },
 "games/vaudeville": {
 "percent": 40,
