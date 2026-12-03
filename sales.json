@@ -1,19 +1,18 @@
 {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "entries": {
 "accidental/final-fantasy-xvi": {
-"percent": 60,
-"price": 19.99
+"percent": 0
 },
 "accidental/ninja-gaiden-3": {
 "percent": 0
 },
 "accidental/ninja-gaiden-4": {
-"percent": 50,
-"price": 34.99
+"percent": 0
 },
 "accidental/resident-evil-6": {
-"percent": 0
+"percent": 75,
+"price": 4.99
 },
 "games/1428-shadows-over-silesia": {
 "percent": 0
@@ -22,18 +21,19 @@
 "percent": 0
 },
 "games/a-space-for-the-unbound": {
-"percent": 0
+"percent": 50,
+"price": 9.99
 },
 "games/ace-attorney-investigations-collection": {
-"percent": 0
+"percent": 40,
+"price": 23.99
 },
 "games/against-the-storm": {
 "percent": 80,
 "price": 5.99
 },
 "games/as-dusk-falls": {
-"percent": 75,
-"price": 7.49
+"percent": 0
 },
 "games/bad-dream-coma": {
 "percent": 0
@@ -46,13 +46,15 @@
 "price": 8.99
 },
 "games/beacon-pines": {
-"percent": 0
+"percent": 70,
+"price": 5.99
 },
 "games/beamng-drive": {
 "percent": 0
 },
 "games/bills-must-be-paid": {
-"percent": 0
+"percent": 20,
+"price": 5.59
 },
 "games/bits-and-bops": {
 "percent": 0
@@ -93,9 +95,11 @@
 "games/conjury": {
 "percent": 0
 },
+"games/cook-serve-delicious": {
+"percent": 0
+},
 "games/cook-serve-delicious-2": {
-"percent": 75,
-"price": 3.74
+"percent": 0
 },
 "games/cookie-clicker": {
 "percent": 0
@@ -104,7 +108,8 @@
 "percent": 0
 },
 "games/cryptmaster": {
-"percent": 0
+"percent": 35,
+"price": 16.24
 },
 "games/cult-of-the-lamb": {
 "percent": 0
@@ -125,7 +130,8 @@
 "price": 12.39
 },
 "games/date-everything": {
-"percent": 0
+"percent": 75,
+"price": 8.74
 },
 "games/dawncaster": {
 "percent": 0
@@ -150,8 +156,7 @@
 "percent": 0
 },
 "games/digimon-world-next-order": {
-"percent": 84,
-"price": 9.59
+"percent": 0
 },
 "games/disco-elysium": {
 "percent": 75,
@@ -178,14 +183,14 @@
 "percent": 0
 },
 "games/escape-from-norwood": {
-"percent": 0
+"percent": 50,
+"price": 2.99
 },
 "games/exapunks": {
 "percent": 0
 },
 "games/f1-25": {
-"percent": 40,
-"price": 29.99
+"percent": 0
 },
 "games/factorio": {
 "percent": 0
@@ -206,43 +211,34 @@
 "percent": 0
 },
 "games/final-fantasy": {
-"percent": 40,
-"price": 7.19
+"percent": 0
 },
 "games/final-fantasy-i-vi-pixel-remaster": {
-"percent": 40,
-"price": 7.19
+"percent": 0
 },
 "games/final-fantasy-ii": {
-"percent": 40,
-"price": 7.19
+"percent": 0
 },
 "games/final-fantasy-iii": {
-"percent": 40,
-"price": 10.79
+"percent": 0
 },
 "games/final-fantasy-iv": {
-"percent": 40,
-"price": 10.79
+"percent": 0
 },
 "games/final-fantasy-ix": {
-"percent": 70,
-"price": 6.29
+"percent": 0
 },
 "games/final-fantasy-resonance": {
 "percent": 0
 },
 "games/final-fantasy-v": {
-"percent": 40,
-"price": 10.79
+"percent": 0
 },
 "games/final-fantasy-vi": {
-"percent": 40,
-"price": 10.79
+"percent": 0
 },
 "games/final-fantasy-xii-the-zodiac-age": {
-"percent": 70,
-"price": 14.99
+"percent": 0
 },
 "games/firebird": {
 "percent": 0
@@ -260,12 +256,14 @@
 "percent": 0
 },
 "games/forza-motorsport": {
-"percent": 60,
-"price": 27.99
+"percent": 0
+},
+"games/ftl-faster-than-light": {
+"percent": 66,
+"price": 3.39
 },
 "games/gears-of-war-e-day": {
-"percent": 30,
-"price": 48.99
+"percent": 0
 },
 "games/gladiator-manager": {
 "percent": 0
@@ -370,15 +368,13 @@
 "percent": 0
 },
 "games/marvel-vs-capcom-infinite": {
-"percent": 80,
-"price": 7.99
+"percent": 0
 },
 "games/melatonin": {
 "percent": 0
 },
 "games/microsoft-flight-simulator-2020": {
-"percent": 65,
-"price": 20.99
+"percent": 0
 },
 "games/monster-prom": {
 "percent": 0
@@ -407,8 +403,7 @@
 "percent": 0
 },
 "games/octopath-traveler": {
-"percent": 70,
-"price": 17.99
+"percent": 0
 },
 "games/outer-wilds": {
 "percent": 50,
@@ -436,7 +431,8 @@
 "percent": 0
 },
 "games/phoenix-wright-ace-attorney-trilogy": {
-"percent": 0
+"percent": 75,
+"price": 7.49
 },
 "games/plague-inc-evolved": {
 "percent": 0
@@ -457,7 +453,8 @@
 "percent": 0
 },
 "games/resident-evil-hd-remaster": {
-"percent": 0
+"percent": 75,
+"price": 4.99
 },
 "games/rhythm-animal-cafe": {
 "percent": 0
@@ -490,6 +487,9 @@
 "games/sequence-storm": {
 "percent": 0
 },
+"games/shambles-sons-of-apocalypse": {
+"percent": 0
+},
 "games/shank": {
 "percent": 0
 },
@@ -497,8 +497,7 @@
 "percent": 0
 },
 "games/sid-meier-s-civilization-vi": {
-"percent": 90,
-"price": 5.99
+"percent": 0
 },
 "games/silence": {
 "percent": 90,
@@ -522,7 +521,8 @@
 "percent": 0
 },
 "games/slay-the-spire": {
-"percent": 0
+"percent": 75,
+"price": 6.24
 },
 "games/slay-the-spire-2": {
 "percent": 0
@@ -531,7 +531,8 @@
 "percent": 0
 },
 "games/songs-of-conquest": {
-"percent": 0
+"percent": 75,
+"price": 7.49
 },
 "games/soulblaze": {
 "percent": 0
@@ -550,8 +551,7 @@
 "price": 3.99
 },
 "games/star-ocean-the-second-story-r": {
-"percent": 50,
-"price": 24.99
+"percent": 0
 },
 "games/star-wars-knights-of-the-old-republic": {
 "percent": 0
@@ -567,11 +567,11 @@
 "percent": 0
 },
 "games/stray-gods": {
-"percent": 50,
-"price": 14.99
+"percent": 0
 },
 "games/street-fighter-6": {
-"percent": 0
+"percent": 50,
+"price": 19.99
 },
 "games/street-fighter-v": {
 "percent": 0
@@ -586,8 +586,7 @@
 "percent": 0
 },
 "games/super-robot-wars-y": {
-"percent": 40,
-"price": 56.99
+"percent": 0
 },
 "games/tangledeep": {
 "percent": 0
@@ -625,12 +624,19 @@
 "games/the-life-and-suffering-of-sir-brante": {
 "percent": 0
 },
+"games/the-longest-journey": {
+"percent": 70,
+"price": 2.99
+},
 "games/the-lord-of-the-rings-adventure-card-game-definitive-edition": {
 "percent": 0
 },
 "games/the-quarry": {
 "percent": 90,
 "price": 6.99
+},
+"games/the-sims-4": {
+"percent": 0
 },
 "games/the-walking-dead-the-telltale-definitive-series": {
 "percent": 0
@@ -642,15 +648,18 @@
 "games/the-wolf-among-us-remastered": {
 "percent": 0
 },
+"games/time-break-chronicles": {
+"percent": 0
+},
 "games/torment-hexus": {
 "percent": 0
 },
 "games/ultra-street-fighter-iv": {
-"percent": 87,
-"price": 3.89
+"percent": 0
 },
 "games/undertale": {
-"percent": 0
+"percent": 80,
+"price": 1.99
 },
 "games/unfair-flips": {
 "percent": 0
@@ -659,21 +668,21 @@
 "percent": 0
 },
 "games/vaudeville": {
-"percent": 40,
-"price": 11.99
+"percent": 0
 },
 "games/voice-of-cards-the-isle-dragon-roars": {
-"percent": 60,
-"price": 11.99
+"percent": 0
 },
 "games/warhammer-40000-rogue-trader": {
 "percent": 0
 },
 "games/wasteland-2": {
-"percent": 75,
-"price": 7.49
+"percent": 0
 },
 "games/welcome-to-the-dark-place": {
+"percent": 0
+},
+"games/wendyquest-legend-of-the-four-corner-stones": {
 "percent": 0
 },
 "games/who-wants-to-be-a-millionaire": {
