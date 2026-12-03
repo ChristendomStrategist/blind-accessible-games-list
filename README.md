@@ -35,6 +35,7 @@ Throughout the list you might find some terms like fully accessible, mostly acce
 - [Against the Storm](https://store.steampowered.com/app/1336490/Against_the_Storm/), PC, with [this mod](https://github.com/rashadnaqeeb/ats-accessibility-mod/)) - fully accessible
 - [Alt Frequencies](https://altfrequencies.com/), all platforms) - fully accessible
 - [As Dusk Falls](https://www.asduskfalls.com/), PC/PS5/Xbox) - fully accessible w/audio description (the game is also available for PS4, but that version is not accessible)
+- [Asura's Wrath](https://en.wikipedia.org/wiki/Asura%27s_Wrath), PC, through [the Asura's Wrath PC recompilation](https://github.com/omar2300/asuras-wrath-pc), with [the Blind Rage mod](https://github.com/Shadowcat42/blind-rage/releases/latest)) - mostly accessible (controller recommended)
 - [Bad Dream: Coma,](https://store.steampowered.com/app/538070/Bad_Dream_Coma/) with the [BDC Access mod,](https://github.com/president-lion/bdc_access) - work in progress, under active development
 - [Balatro](https://store.steampowered.com/app/2379780/Balatro/), PC, with [the Blindfold mod](https://github.com/bradjrenshaw/blindfold/)) - fully accessible
 - [Battle Brothers](https://store.steampowered.com/app/365360/Battle_Brothers/), PC, with [The Unseen Banner mod](https://github.com/aefren/the-unseen-banner)) - mostly accessible
@@ -54,6 +55,7 @@ Throughout the list you might find some terms like fully accessible, mostly acce
 - [Coffee Talk](https://store.steampowered.com/app/914800/Coffee_Talk/), PC, with [the Coffee Talk Access mod](https://github.com/objectinspace/coffee-talk-access)) - fully accessible
 - [Conjury](https://store.steampowered.com/app/2684520/Conjury/), PC/Android/iOS) - fully accessible
 - [Candy Crush Saga](https://apps.microsoft.com/detail/9nblggh18846), PC, with [the AccessiCrush mod](https://lillaire.net/accessicrush/)) - work in progress
+- [Cook, Serve, Delicious!](https://store.steampowered.com/app/247020/Cook_Serve_Delicious/), PC, with [the Access Delicious 1 mod](https://ko-fi.com/s/371376d64a)) - limited information
 - [Cook, Serve, Delicious! 2!!](https://store.steampowered.com/app/386620/Cook_Serve_Delicious_2/), PC, with [the Access Delicious 2 mod](https://ko-fi.com/s/caf789d009)) - limited information
 - [Cookie Clicker](https://store.steampowered.com/app/1454400/Cookie_Clicker/), PC (specifically the Steam version), with [this mod](https://arctic-labs.com/cookie-clicker-access)) - fully accessible
 - [Crusader Kings III](https://store.steampowered.com/app/1158310/Crusader_Kings_III/), PC, with [this mod](https://forum.paradoxplaza.com/forum/threads/mod-ocr-support-a-mod-for-blind-and-visually-impaired-players.1619475/)) - fully accessible with OCR. This means that everything can be played, but the mod relies on using live OCR instead of directly outputting text to a tts.
@@ -120,6 +122,7 @@ Throughout the list you might find some terms like fully accessible, mostly acce
 - [Fortnite](https://www.fortnite.com/), PC, with [the FA11y mod](https://github.com/GreenBeanGravy/FA11y), aim assist available separately [here](https://discord.com/invite/bZa35NZy8Y)) - playable, but a bit tricky to learn. Also requires a good computer because the mod uses machine learning for everything
 - [Forza Motorsport](https://www.xbox.com/en-GB/games/store/forza-motorsport/9PNQKHFLM2WQ), PC/Xbox) - fully accessible, high learning curve, includes audio description
 - [Friday Night Funkin](https://ninja-muffin24.itch.io/funkin), PC, with [this fork](https://forum.audiogames.net/topic/57690/)) - fully accessible
+- [FTL: Faster Than Light](https://store.steampowered.com/app/212680/FTL_Faster_Than_Light/), PC, with [the FtlAccess mod](https://github.com/Makenann/FtlAccess/releases/latest)) - fully accessible, requires NVDA
 - [Gears of War: E-Day](https://store.steampowered.com/app/3010850/Gears_of_War_EDay/), PC/Xbox) - limited information
 - [Gladiator Manager](https://store.steampowered.com/app/1251970/Gladiator_Manager/), PC, with [the Gladiator Manager Access mod](https://github.com/druidah/Gladiator-Manager-Access/)) - mostly accessible, a bit clunky
 - [God of War Ragnarok](https://store.steampowered.com/app/2322010/God_of_War_Ragnark/), PS4/PS5) - partially accessible, half-baked accessibility with many features broken or partially finished (like the screen reader not reading most of the game), but there is a guide, [available here](https://reviews.sightlesskombat.com/RG.shtml) specifically meant to help blind players get around these issues. Also there is audio description, but with many grammatical errors.
@@ -140,7 +143,7 @@ Throughout the list you might find some terms like fully accessible, mostly acce
 - [Heroes of Might and Magic 3](https://www.gog.com/en/game/heroes_of_might_and_magic_3_complete_edition), PC, with [the VCMIAccess mod](https://github.com/HappyStarfish/VcmiAccess/)) - work in progress, under active development
 - [Higurashi When They Cry Hou](https://store.steampowered.com/app/310360/Higurashi_When_They_Cry_Hou_Ch1_Onikakushi/), PC, with [the Moukakushi mod](https://setzaryix.github.io/arozv/higurashi/moukakushi/)) - fully accessible
 - [House Party](https://store.steampowered.com/app/611790/House_Party/), PC, with [the House Access mod](https://github.com/swarup-developer/house-access)) - work in progress
-- [Infinity Blade II](https://archive.org/details/infinity-blade-ii-pc), PC (fan-preserved port of the mobile game), with [the IB2 Access mod](https://forum.audiogames.net/topic/60684/)) - fully accessible
+- [Infinity Blade II](https://archive.org/details/infinity-blade-ii-pc), PC (fan-preserved port of the mobile game), with [the IB2 Access mod](https://forum.audiogames.net/topic/60684/), latest version [here](https://www.icloud.com/iclouddrive/02baFH1NmcBI9zyWsvhfY9v0Q#Infinity_Blade_II_Accessibility_Mod_v1.0.2)) - fully accessible
 - [Injustice 2](https://store.steampowered.com/app/627270/Injustice_2/), PC, with [the Injustice 2 Accessibility mod](https://www.gigasoundproject.com/mods/)) - work in progress
 - [Inscryption](https://store.steampowered.com/app/1092790/Inscryption/), PC, with [the IKMA mod](https://github.com/Zamar21/InscryptionAccess)) - work in progress
 - [Iron Lung](https://store.steampowered.com/app/1846170/Iron_Lung/), PC, with [this mod](https://github.com/liliancoghlan1-tech/iron-lung-accessibility)) - fully accessible
@@ -189,7 +192,7 @@ Throughout the list you might find some terms like fully accessible, mostly acce
 - [Pastel Parade](https://store.steampowered.com/app/2685840/PastelParade/), PC, with [this mod](https://chikutaku-luyi.itch.io/ppa11y)) - fully accessible
 - [Path of Exile](https://store.steampowered.com/app/238960/Path_of_Exile/), PC, with [the PoE1Access mod](https://github.com/Random4358/PoE1Access)) - work in progress
 - [Path of Exile 2](https://store.steampowered.com/app/2694490/Path_of_Exile_2/), PC, with [the Path of Exile 2 Access mod](https://github.com/Ali-Bueno/poe2-access)) - work in progress
-- [Persona 3 Reload](https://store.steampowered.com/app/2161700/Persona_3_Reload/), PC, with [the Arcana mod](https://github.com/ChipsAhoiMcCoy/persona-3-access/releases/tag/v0.1.0-alpha.3)) - work in progress
+- [Persona 3 Reload](https://store.steampowered.com/app/2161700/Persona_3_Reload/), PC, with [the Arcana mod](https://github.com/ChipsAhoiMcCoy/arcana/releases/tag/v0.9.0)) - work in progress
 - [Persona 4 Golden](https://store.steampowered.com/app/1113000/Persona_4_Golden/), PC, with [the Persona 4 Golden Access mod](https://github.com/AquaRose7/Persona-4-Golden-Access)) - work in progress, under active development
 - [Phoenix Wright: Ace Attorney Trilogy](https://store.steampowered.com/app/787480/Phoenix_Wright_Ace_Attorney_Trilogy/), PC, with [this mod](https://github.com/LordLuceus/PhoenixWrightTrilogy/)) - fully accessible
 - [Pirates Lore](https://pbt429.itch.io/pirates-lore), browser/PC) - fully accessible
@@ -231,6 +234,7 @@ Throughout the list you might find some terms like fully accessible, mostly acce
 - [Sally Face](https://store.steampowered.com/app/541570/Sally_Face__Episode_One/), PC, with [the Sally Face Access mod](https://github.com/president-lion/sally_face_access)) - fully accessible
 - [Scam With Your Friends](https://store.steampowered.com/app/4954910/Scam_With_Your_Friends/), PC, with [the Scam Access mod](https://github.com/Yuki-Starno-stack/scam-access/releases/tag/v1.0.0)) - limited information
 - [Sequence Storm](https://store.steampowered.com/app/630640/Sequence_Storm/), PC) - fully accessible
+- [Shambles: Sons of Apocalypse](https://store.steampowered.com/app/2289630/Shambles_Sons_of_Apocalypse/), PC, with [the ShamblesAccess mod](https://github.com/dianguangxiake/ShamblesAccess)) - work in progress, under active development
 - [Shank](https://store.steampowered.com/app/6120/Shank/), with [the Shank Access mod](https://github.com/KarlBelanger/shank_access)) - fully accessible
 - [Sid Meier's Alpha Centauri](https://www.gog.com/en/game/sid_meiers_alpha_centauri), PC, with [the SMAC Access mod](https://github.com/HappyStarfish/smac-access)) - work in progress, under active development
 - [Sid Meier's Civilization V](https://store.steampowered.com/app/8930/Sid_Meiers_Civilization_V/), PC, with [the Civ V Access mod](https://github.com/rashadnaqeeb/Civ-V-Access)) - fully accessible, requires the Brave New World Expansion
@@ -279,11 +283,15 @@ Throughout the list you might find some terms like fully accessible, mostly acce
 - [The Last of Us part II.](https://store.steampowered.com/app/2531310/The_Last_of_Us_Part_II_Remastered/), PC/PS4/PS5) - fully accessible, but the PS5 and PC versions have more features like audio description and higher quality TTS with support for all game languages
 - [The Life and Suffering of Prince Jerian,](https://store.steampowered.com/app/2936290/The_Life_and_Suffering_of_Prince_Jerian/) PC, with the [Jerian Access mod,[(https://github.com/blindadventurer/jerian-access/releases/tag/v0.9.4) - work in progress, under active development
 - [The Life and Suffering of Sir Brante](https://store.steampowered.com/app/1272160/The_Life_and_Suffering_of_Sir_Brante/), PC, with [the Brante Access mod](https://github.com/rashadnaqeeb/brante-access/) - fully accessible
+- [The Longest Journey](https://store.steampowered.com/app/6310/The_Longest_Journey/), PC, with [the Longest Journey Access mod](https://github.com/Lirin111/The-Longest-Journey-Access)) - fully accessible w/audio description
 - [The Lord of the Rings: Adventure Card Game - Definitive Edition](https://store.steampowered.com/app/509580/The_Lord_of_the_Rings_Adventure_Card_Game__Definitive_Edition/), PC, with [the LOTR Access mod](https://www.dropbox.com/scl/fi/2mj107lc9cv3xkf7fpzxs/LOTR-Access-1.0.zip?rlkey=b2q9uir6q16ynn3q4dddticxc&dl=0)) - fully accessible
 - [The Quarry,](https://store.steampowered.com/app/1577120/The_Quarry/) with the [Quarry Access mod,](https://github.com/futyn-maker/the_quarry_access) - work in progress (controller recommended)
+- [The Sims 2: Castaway](https://en.wikipedia.org/wiki/The_Sims_2:_Castaway), PC, with [this Windows build](https://syslen.eu/The-Sims-2-Castaway-Windows.zip)) - limited information
+- [The Sims 4](https://store.steampowered.com/app/1222670/The_Sims_4/), PC, with [the TS4 Access mod](https://github.com/LeonianUniverse478/Sims4Access)) - work in progress, under active development
 - [The Walking Dead: The Telltale Definitive Series](https://store.steampowered.com/app/1449690/The_Walking_Dead_The_Telltale_Definitive_Series/), PC, with [the TWD Access mod](https://github.com/Kongster90/TWDAccess/releases/latest/)) - fully accessible
 - [The Witcher 3: Wild Hunt](https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/), PC, with [the WitcherAccess mod](https://www.nexusmods.com/witcher3/mods/15538)) - fully accessible
 - [The Wolf Among Us Remastered](https://store.steampowered.com/app/3884860/The_Wolf_Among_Us_Remastered/), PC, with [the WolfAccess mod](https://github.com/jeremdo95/WolfAmongUsAccess)) - fully accessible
+- [Time Break Chronicles](https://store.steampowered.com/app/1393500/Time_Break_Chronicles/), PC, with [the Chronophone mod](https://github.com/EarthboundPromoter/Chronophone)) - work in progress
 - [Torment Hexus](https://store.steampowered.com/app/3238420/Torment_Hexus/), PC) - work in progress, under active development
 - [Ultra Street Fighter IV](https://store.steampowered.com/app/45760/Ultra_Street_Fighter_IV/), PC, with [the Fighting Chance mod](https://github.com/buu420/fighting-chance)) - work in progress
 - [Undertale](https://store.steampowered.com/app/391540/Undertale/), PC, with [this mod](https://github.com/liliancoghlan1-tech/undertale-nvda-access) - mostly accessible
@@ -296,6 +304,7 @@ Throughout the list you might find some terms like fully accessible, mostly acce
 - [Warhammer 40000: Rogue Trader](https://store.steampowered.com/app/2186680/Warhammer_40000_Rogue_Trader/) PC, with the [RTAccess mod,](https://github.com/alex19EP/WH40KRTAccess/releases/tag/dev) - work in progress, under active development
 - [Wasteland 2](https://store.steampowered.com/agecheck/app/240760/), PC, with [this mod](https://github.com/Berenion/wasteland2-accessibility-mod)) - work in progress, under active development
 - [Welcome to the Dark Place](https://store.steampowered.com/app/1135700/Welcome_To_The_Dark_Place/), PC, with [this mod](https://github.com/Jericho-Dread/welcome-to-the-dark-place-accessibility-mods)) - work in progress, under active development
+- [WendyQuest: Legend of the Four Corner Stones](https://store.steampowered.com/app/3339970/WendyQuest_Legend_of_the_Four_Corner_Stones/), PC, with [the Wendy Quest Screen Reader mod](https://github.com/bladestorm360/WendyQuestAccess/releases/tag/v1.0.0)) - mostly accessible
 - [Who wants to be a millionaire?](https://store.steampowered.com/app/1356240/Who_Wants_To_Be_A_Millionaire/), PC, with [the VI Millionaire mod](https://arctic-labs.com/vi-millionaire)) - fully accessible minus one mode
 - [Wingspan](https://store.steampowered.com/app/1054490/Wingspan/), PC, with [the Wingspan Access mod](https://github.com/Timtam/wingspan-access/releases/latest/)) - work in progress
 - [World Empire 2027 and spinoffs](https://store.steampowered.com/app/1873540/World_Empire_2027/), PC/Android/iOS) - fully accessible
@@ -317,6 +326,7 @@ Throughout the list you might find some terms like fully accessible, mostly acce
 These are games that are playable, but without the developers or modders specifically including accessibility for us. Experience with these games may vary.
 - Most fighting games (e.g. older [Mortal Kombat](https://www.mortalkombat.com/))
 - [Rhythm Heaven](https://www.nintendo.com/us/store/products/rhythm-heaven-megamix-3ds/), Nintendo 3DS) - accidentally playable, menu guide available [here](https://forum.audiogames.net/topic/19099/rhythm-heaven-megamix-menu-guide/)
+- [Rhythm Heaven Advance](https://github.com/RHAdvance/RhythmHeavenAdvance/releases), emulated on PC, the fan English translation of the Game Boy Advance game Rhythm Tengoku) - accidentally playable
 - [13 Sentinels: Aegis Rim](https://atlus.com/13sentinels/), PS4/PS5/Switch) - playable, more information and guide available [here](https://breakdownwalls.net/wp-content/uploads/2021/02/13-Sentinels-Guide.html)
 - [Ninja Gaiden 3](https://store.steampowered.com/app/1369760/NINJA_GAIDEN_3_Razors_Edge_NINJA_GAIDEN_Master_Collection/)): OCR required, has navigation assist which makes it playable
 - [Resident Evil 6](https://store.steampowered.com/app/221040/Resident_Evil_6/)): OCR required, has navigation assist which makes it playable.
