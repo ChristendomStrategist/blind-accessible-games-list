@@ -60,6 +60,9 @@
   "accidental/rhythm-heaven": {
    "added": "2025-06-22"
   },
+  "accidental/rhythm-heaven-advance": {
+   "added": "2026-12-02"
+  },
   "accidental/the-jackbox-party-pack-series": {
    "added": "2025-12-05"
   },
@@ -140,6 +143,9 @@
    ],
    "rating": 91,
    "ratingCount": 3307
+  },
+  "games/asura-s-wrath": {
+   "added": "2026-12-02"
   },
   "games/bad-dream-coma": {
    "added": "2026-09-22",
@@ -356,6 +362,19 @@
    ],
    "rating": 97,
    "ratingCount": 34
+  },
+  "games/cook-serve-delicious": {
+   "added": "2026-12-02",
+   "source": "steam",
+   "released": "2013-10-08",
+   "price": 12.99,
+   "genres": [
+    "Action",
+    "Simulation",
+    "Strategy"
+   ],
+   "rating": 95,
+   "ratingCount": 3719
   },
   "games/cook-serve-delicious-2": {
    "added": "2026-11-02",
@@ -958,6 +977,18 @@
   },
   "games/friday-night-funkin": {
    "added": "2025-12-29"
+  },
+  "games/ftl-faster-than-light": {
+   "added": "2026-12-02",
+   "source": "steam",
+   "released": "2012-09-14",
+   "price": 9.99,
+   "genres": [
+    "Simulation",
+    "Strategy"
+   ],
+   "rating": 95,
+   "ratingCount": 63190
   },
   "games/gears-of-war-e-day": {
    "added": "2026-11-02",
@@ -1861,6 +1892,17 @@
    "rating": 94,
    "ratingCount": 189
   },
+  "games/shambles-sons-of-apocalypse": {
+   "added": "2026-12-02",
+   "source": "steam",
+   "released": "2025-06-26",
+   "price": 19.99,
+   "genres": [
+    "Adventure",
+    "RPG",
+    "Strategy"
+   ]
+  },
   "games/shank": {
    "added": "2026-10-04",
    "source": "steam",
@@ -2352,6 +2394,19 @@
    "rating": 90,
    "ratingCount": 8619
   },
+  "games/the-longest-journey": {
+   "added": "2026-12-02",
+   "source": "steam",
+   "released": "2007-05-01",
+   "price": 9.99,
+   "genres": [
+    "Action",
+    "Adventure",
+    "RPG"
+   ],
+   "rating": 89,
+   "ratingCount": 1902
+  },
   "games/the-lord-of-the-rings-adventure-card-game-definitive-edition": {
    "added": "2026-11-21",
    "source": "steam",
@@ -2375,6 +2430,22 @@
    ],
    "rating": 83,
    "ratingCount": 16971
+  },
+  "games/the-sims-2-castaway": {
+   "added": "2026-12-02"
+  },
+  "games/the-sims-4": {
+   "added": "2026-12-02",
+   "source": "steam",
+   "released": "2020-06-18",
+   "price": 0,
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Simulation"
+   ],
+   "rating": 86,
+   "ratingCount": 204053
   },
   "games/the-walking-dead-the-telltale-definitive-series": {
    "added": "2026-11-21",
@@ -2410,6 +2481,18 @@
    ],
    "rating": 94,
    "ratingCount": 1496
+  },
+  "games/time-break-chronicles": {
+   "added": "2026-12-02",
+   "source": "steam",
+   "released": "2020-09-01",
+   "price": 14.99,
+   "genres": [
+    "RPG",
+    "Strategy"
+   ],
+   "rating": 91,
+   "ratingCount": 255
   },
   "games/torment-hexus": {
    "added": "2026-08-25",
@@ -2527,6 +2610,19 @@
    "genres": [
     "Adventure"
    ]
+  },
+  "games/wendyquest-legend-of-the-four-corner-stones": {
+   "added": "2026-12-02",
+   "source": "steam",
+   "released": "2026-11-03",
+   "price": 0,
+   "genres": [
+    "Adventure",
+    "Casual",
+    "RPG"
+   ],
+   "rating": 95,
+   "ratingCount": 1034
   },
   "games/who-wants-to-be-a-millionaire": {
    "added": "2026-01-28",
