@@ -1,5 +1,5 @@
 {
-"checked": "2026-12-03",
+"checked": "2026-12-05",
 "entries": {
 "accidental/final-fantasy-xvi": {
 "percent": 0
@@ -60,8 +60,7 @@
 "percent": 0
 },
 "games/blippo-plus": {
-"percent": 40,
-"price": 8.99
+"percent": 0
 },
 "games/bop-it-the-videogame": {
 "percent": 0
@@ -163,8 +162,7 @@
 "price": 9.99
 },
 "games/doki-doki-literature-club-plus": {
-"percent": 30,
-"price": 10.49
+"percent": 0
 },
 "games/doom-doom-2-heretic-hexon": {
 "percent": 0
@@ -470,8 +468,7 @@
 "price": 14.99
 },
 "games/rimworld": {
-"percent": 20,
-"price": 27.99
+"percent": 0
 },
 "games/roller-coaster-tycoon-2": {
 "percent": 75,
@@ -619,10 +616,12 @@
 "percent": 0
 },
 "games/the-life-and-suffering-of-prince-jerian": {
-"percent": 0
+"percent": 30,
+"price": 17.49
 },
 "games/the-life-and-suffering-of-sir-brante": {
-"percent": 0
+"percent": 70,
+"price": 5.99
 },
 "games/the-longest-journey": {
 "percent": 70,
@@ -692,7 +691,8 @@
 "percent": 0
 },
 "games/world-empire-2027-and-spinoffs": {
-"percent": 0
+"percent": 30,
+"price": 13.99
 },
 "games/worldbox": {
 "percent": 0
