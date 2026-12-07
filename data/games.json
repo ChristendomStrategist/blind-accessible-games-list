@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "historyStart": "2025-04-03",
  "entries": {
   "accidental/13-sentinels-aegis-rim": {
@@ -18,7 +18,7 @@
     "RPG"
    ],
    "rating": 79,
-   "ratingCount": 24908
+   "ratingCount": 24996
   },
   "accidental/most-fighting-games": {
    "added": "2025-04-03"
@@ -55,7 +55,7 @@
     "Adventure"
    ],
    "rating": 78,
-   "ratingCount": 52945
+   "ratingCount": 53017
   },
   "accidental/rhythm-heaven": {
    "added": "2025-06-22"
@@ -106,7 +106,7 @@
     "Indie"
    ],
    "rating": 94,
-   "ratingCount": 80371
+   "ratingCount": 80502
   },
   "games/a-monster-s-expedition": {
    "added": "2026-12-06",
@@ -153,7 +153,7 @@
     "Strategy"
    ],
    "rating": 95,
-   "ratingCount": 33912
+   "ratingCount": 34030
   },
   "games/alt-frequencies": {
    "added": "2026-05-16"
@@ -194,7 +194,7 @@
     "Strategy"
    ],
    "rating": 98,
-   "ratingCount": 163705
+   "ratingCount": 163941
   },
   "games/battle-brothers": {
    "added": "2026-08-04",
@@ -207,7 +207,7 @@
     "Strategy"
    ],
    "rating": 88,
-   "ratingCount": 26600
+   "ratingCount": 26669
   },
   "games/beacon-pines": {
    "added": "2026-11-02",
@@ -231,7 +231,7 @@
     "Simulation"
    ],
    "rating": 97,
-   "ratingCount": 404064
+   "ratingCount": 404903
   },
   "games/bills-must-be-paid": {
    "added": "2026-11-02",
@@ -296,8 +296,8 @@
     "Adventure",
     "RPG"
    ],
-   "rating": 98,
-   "ratingCount": 1088
+   "rating": 97,
+   "ratingCount": 1000
   },
   "games/buckshot-roulette": {
    "added": "2026-04-02",
@@ -309,7 +309,7 @@
     "Simulation"
    ],
    "rating": 95,
-   "ratingCount": 113314
+   "ratingCount": 113550
   },
   "games/call-of-duty-4-modern-warfare": {
    "added": "2026-12-06",
@@ -334,7 +334,7 @@
     "Adventure"
    ],
    "rating": 95,
-   "ratingCount": 2314
+   "ratingCount": 1642
   },
   "games/citizen-sleeper": {
    "added": "2026-07-30",
@@ -385,7 +385,7 @@
     "Casual"
    ],
    "rating": 95,
-   "ratingCount": 11409
+   "ratingCount": 11416
   },
   "games/conjury": {
    "added": "2026-05-16",
@@ -436,7 +436,7 @@
     "Strategy"
    ],
    "rating": 96,
-   "ratingCount": 89507
+   "ratingCount": 89606
   },
   "games/crusader-kings-iii": {
    "added": "2025-04-03",
@@ -449,7 +449,7 @@
     "Strategy"
    ],
    "rating": 90,
-   "ratingCount": 95704
+   "ratingCount": 96396
   },
   "games/cryptmaster": {
    "added": "2026-03-26",
@@ -474,7 +474,7 @@
     "Strategy"
    ],
    "rating": 96,
-   "ratingCount": 115011
+   "ratingCount": 115290
   },
   "games/cultist-simulator": {
    "added": "2026-11-21",
@@ -497,7 +497,7 @@
     "RPG"
    ],
    "rating": 88,
-   "ratingCount": 912734
+   "ratingCount": 916337
   },
   "games/darkest-dungeon": {
    "added": "2026-08-25",
@@ -509,7 +509,7 @@
     "Strategy"
    ],
    "rating": 92,
-   "ratingCount": 142843
+   "ratingCount": 143021
   },
   "games/darkest-dungeon-ii": {
    "added": "2026-08-25",
@@ -521,13 +521,13 @@
     "Strategy"
    ],
    "rating": 75,
-   "ratingCount": 24769
+   "ratingCount": 24829
   },
   "games/date-everything": {
    "added": "2026-03-26",
    "source": "steam",
    "released": "2025-06-17",
-   "price": 29.99,
+   "price": 34.99,
    "genres": [
     "Simulation"
    ]
@@ -553,8 +553,8 @@
     "Simulation",
     "Strategy"
    ],
-   "rating": 87,
-   "ratingCount": 7028
+   "rating": 86,
+   "ratingCount": 7974
   },
   "games/deep-rock-galactic-survivor": {
    "added": "2026-02-26",
@@ -565,7 +565,7 @@
     "Action"
    ],
    "rating": 86,
-   "ratingCount": 46972
+   "ratingCount": 47046
   },
   "games/diablo": {
    "added": "2026-01-28"
@@ -594,7 +594,7 @@
     "RPG"
    ],
    "rating": 70,
-   "ratingCount": 62621
+   "ratingCount": 62786
   },
   "games/dicey-dungeons": {
    "added": "2026-11-02",
@@ -640,7 +640,7 @@
     "RPG"
    ],
    "rating": 93,
-   "ratingCount": 119776
+   "ratingCount": 119973
   },
   "games/dissidia-final-fantasy-nt-free-edition": {
    "added": "2026-12-06",
@@ -662,7 +662,7 @@
     "Casual"
    ],
    "rating": 97,
-   "ratingCount": 30949
+   "ratingCount": 31230
   },
   "games/doom-doom-2-heretic-hexon": {
    "added": "2026-03-26",
@@ -673,7 +673,7 @@
     "Action"
    ],
    "rating": 97,
-   "ratingCount": 25868
+   "ratingCount": 25912
   },
   "games/dragon-ball-sparking-zero": {
    "added": "2025-12-11",
@@ -684,7 +684,7 @@
     "Action"
    ],
    "rating": 87,
-   "ratingCount": 50937
+   "ratingCount": 50974
   },
   "games/dragon-ball-z-budokai-and-budokai-3": {
    "added": "2026-11-21"
@@ -702,7 +702,7 @@
     "RPG"
    ],
    "rating": 93,
-   "ratingCount": 44286
+   "ratingCount": 44306
   },
   "games/dragon-quest-ix-sentinels-of-the-starry-skies": {
    "added": "2026-11-23"
@@ -791,7 +791,7 @@
     "Strategy"
    ],
    "rating": 98,
-   "ratingCount": 194485
+   "ratingCount": 194696
   },
   "games/fallout-3": {
    "added": "2026-11-02",
@@ -802,7 +802,7 @@
     "RPG"
    ],
    "rating": 81,
-   "ratingCount": 18120
+   "ratingCount": 18128
   },
   "games/fallout-4": {
    "added": "2026-02-26",
@@ -813,7 +813,7 @@
     "RPG"
    ],
    "rating": 82,
-   "ratingCount": 292810
+   "ratingCount": 293017
   },
   "games/fallout-new-vegas": {
    "added": "2026-09-25",
@@ -825,7 +825,7 @@
     "RPG"
    ],
    "rating": 96,
-   "ratingCount": 213797
+   "ratingCount": 213971
   },
   "games/fear-and-hunger": {
    "added": "2026-07-12",
@@ -857,7 +857,7 @@
     "RPG"
    ],
    "rating": 95,
-   "ratingCount": 6813
+   "ratingCount": 8355
   },
   "games/final-fantasy-i-vi-pixel-remaster": {
    "added": "2026-01-16",
@@ -868,7 +868,7 @@
     "RPG"
    ],
    "rating": 95,
-   "ratingCount": 6813
+   "ratingCount": 8355
   },
   "games/final-fantasy-ii": {
    "added": "2026-01-16",
@@ -878,8 +878,8 @@
    "genres": [
     "RPG"
    ],
-   "rating": 81,
-   "ratingCount": 2646
+   "rating": 82,
+   "ratingCount": 3360
   },
   "games/final-fantasy-iii": {
    "added": "2026-01-16",
@@ -890,7 +890,7 @@
     "RPG"
    ],
    "rating": 93,
-   "ratingCount": 2219
+   "ratingCount": 2716
   },
   "games/final-fantasy-iv": {
    "added": "2026-01-16",
@@ -900,8 +900,8 @@
    "genres": [
     "RPG"
    ],
-   "rating": 91,
-   "ratingCount": 2367
+   "rating": 92,
+   "ratingCount": 2890
   },
   "games/final-fantasy-ix": {
    "added": "2025-11-02",
@@ -912,7 +912,7 @@
     "RPG"
    ],
    "rating": 95,
-   "ratingCount": 12656
+   "ratingCount": 12677
   },
   "games/final-fantasy-resonance": {
    "added": "2026-11-21",
@@ -933,8 +933,8 @@
    "genres": [
     "RPG"
    ],
-   "rating": 89,
-   "ratingCount": 1935
+   "rating": 90,
+   "ratingCount": 2405
   },
   "games/final-fantasy-vi": {
    "added": "2025-11-02",
@@ -944,8 +944,8 @@
    "genres": [
     "RPG"
    ],
-   "rating": 91,
-   "ratingCount": 3811
+   "rating": 92,
+   "ratingCount": 4755
   },
   "games/final-fantasy-xii-the-zodiac-age": {
    "added": "2026-09-25",
@@ -1047,7 +1047,7 @@
     "Strategy"
    ],
    "rating": 95,
-   "ratingCount": 63190
+   "ratingCount": 63206
   },
   "games/gears-of-war-e-day": {
    "added": "2026-11-02",
@@ -1096,7 +1096,7 @@
     "RPG"
    ],
    "rating": 90,
-   "ratingCount": 33610
+   "ratingCount": 33752
   },
   "games/grand-theft-auto-v-legacy": {
    "added": "2026-11-21",
@@ -1120,7 +1120,7 @@
     "Simulation"
    ],
    "rating": 86,
-   "ratingCount": 40495
+   "ratingCount": 40522
   },
   "games/graveyard-keeper-2": {
    "added": "2026-11-02",
@@ -1144,7 +1144,7 @@
     "RPG"
    ],
    "rating": 93,
-   "ratingCount": 94598
+   "ratingCount": 94715
   },
   "games/guildrun": {
    "added": "2026-09-22",
@@ -1164,7 +1164,7 @@
     "Simulation"
    ],
    "rating": 94,
-   "ratingCount": 17000
+   "ratingCount": 17009
   },
   "games/hades": {
    "added": "2025-04-03",
@@ -1176,7 +1176,7 @@
     "RPG"
    ],
    "rating": 98,
-   "ratingCount": 288473
+   "ratingCount": 288855
   },
   "games/hades-ii": {
    "added": "2025-04-03",
@@ -1188,7 +1188,7 @@
     "RPG"
    ],
    "rating": 96,
-   "ratingCount": 116940
+   "ratingCount": 117206
   },
   "games/halloween": {
    "added": "2026-11-02"
@@ -1262,7 +1262,7 @@
     "Simulation"
    ],
    "rating": 86,
-   "ratingCount": 14022
+   "ratingCount": 14026
   },
   "games/infinity-blade-ii": {
    "added": "2026-11-02"
@@ -1276,7 +1276,7 @@
     "Action"
    ],
    "rating": 86,
-   "ratingCount": 17629
+   "ratingCount": 17657
   },
   "games/inscryption": {
    "added": "2026-11-02",
@@ -1288,7 +1288,7 @@
     "Strategy"
    ],
    "rating": 97,
-   "ratingCount": 136807
+   "ratingCount": 136952
   },
   "games/iron-lung": {
    "added": "2026-07-30",
@@ -1364,7 +1364,7 @@
     "Strategy"
    ],
    "rating": 90,
-   "ratingCount": 33398
+   "ratingCount": 33672
   },
   "games/kingdoms-and-castles": {
    "added": "2026-04-24",
@@ -1376,7 +1376,7 @@
     "Strategy"
    ],
    "rating": 94,
-   "ratingCount": 30568
+   "ratingCount": 30591
   },
   "games/koikatsu-party": {
    "added": "2026-09-25",
@@ -1397,7 +1397,7 @@
     "Adventure"
    ],
    "rating": 97,
-   "ratingCount": 412504
+   "ratingCount": 412575
   },
   "games/life-is-strange-before-the-storm": {
    "added": "2026-07-30",
@@ -1409,7 +1409,7 @@
     "Adventure"
    ],
    "rating": 93,
-   "ratingCount": 33544
+   "ratingCount": 33548
   },
   "games/loco-motive": {
    "added": "2025-12-29",
@@ -1505,7 +1505,7 @@
     "Simulation"
    ],
    "rating": 79,
-   "ratingCount": 70718
+   "ratingCount": 70772
   },
   "games/minecraft-java-edition": {
    "added": "2025-04-03"
@@ -1519,7 +1519,7 @@
     "Simulation"
    ],
    "rating": 93,
-   "ratingCount": 12304
+   "ratingCount": 12303
   },
   "games/monster-train": {
    "added": "2026-01-28",
@@ -1530,7 +1530,7 @@
     "Strategy"
    ],
    "rating": 96,
-   "ratingCount": 20006
+   "ratingCount": 20012
   },
   "games/monster-train-2": {
    "added": "2026-05-16",
@@ -1563,7 +1563,7 @@
     "Action"
    ],
    "rating": 75,
-   "ratingCount": 35061
+   "ratingCount": 35174
   },
   "games/mortal-kombat-11": {
    "added": "2026-11-21",
@@ -1574,7 +1574,7 @@
     "Action"
    ],
    "rating": 89,
-   "ratingCount": 87692
+   "ratingCount": 87817
   },
   "games/mortal-kombat-komplete-edition": {
    "added": "2026-11-23"
@@ -1596,8 +1596,8 @@
    "genres": [
     "Casual"
    ],
-   "rating": 96,
-   "ratingCount": 231579
+   "rating": 97,
+   "ratingCount": 233580
   },
   "games/no-i-m-not-a-human": {
    "added": "2026-06-17",
@@ -1617,7 +1617,7 @@
     "RPG"
    ],
    "rating": 85,
-   "ratingCount": 14209
+   "ratingCount": 14246
   },
   "games/osu": {
    "added": "2026-08-25"
@@ -1632,7 +1632,7 @@
     "Adventure"
    ],
    "rating": 96,
-   "ratingCount": 91910
+   "ratingCount": 92220
   },
   "games/oxygen-not-included": {
    "added": "2026-03-26",
@@ -1643,7 +1643,7 @@
     "Simulation"
    ],
    "rating": 97,
-   "ratingCount": 137903
+   "ratingCount": 138119
   },
   "games/paralives": {
    "added": "2026-09-22",
@@ -1652,7 +1652,9 @@
    "price": 39.99,
    "genres": [
     "Simulation"
-   ]
+   ],
+   "rating": 90,
+   "ratingCount": 22037
   },
   "games/pastel-parade": {
    "added": "2026-01-28",
@@ -1676,7 +1678,7 @@
     "RPG"
    ],
    "rating": 89,
-   "ratingCount": 251637
+   "ratingCount": 251824
   },
   "games/path-of-exile-2": {
    "added": "2026-11-23",
@@ -1702,7 +1704,7 @@
     "Strategy"
    ],
    "rating": 95,
-   "ratingCount": 46558
+   "ratingCount": 46748
   },
   "games/persona-4-golden": {
    "added": "2026-07-12",
@@ -1713,7 +1715,7 @@
     "RPG"
    ],
    "rating": 97,
-   "ratingCount": 72131
+   "ratingCount": 72193
   },
   "games/phoenix-wright-ace-attorney-trilogy": {
    "added": "2025-12-29",
@@ -1724,7 +1726,7 @@
     "Adventure"
    ],
    "rating": 98,
-   "ratingCount": 36243
+   "ratingCount": 36307
   },
   "games/pirates-lore": {
    "added": "2026-11-21"
@@ -1740,7 +1742,7 @@
     "Strategy"
    ],
    "rating": 94,
-   "ratingCount": 60687
+   "ratingCount": 60749
   },
   "games/plants-vs-zombies": {
    "added": "2025-04-03",
@@ -1751,7 +1753,7 @@
     "Strategy"
    ],
    "rating": 98,
-   "ratingCount": 145285
+   "ratingCount": 145423
   },
   "games/please-be-happy": {
    "added": "2026-11-21",
@@ -1810,7 +1812,7 @@
     "Simulation"
    ],
    "rating": 94,
-   "ratingCount": 380675
+   "ratingCount": 381681
   },
   "games/red-black": {
    "added": "2026-05-16",
@@ -1847,7 +1849,7 @@
     "Adventure"
    ],
    "rating": 92,
-   "ratingCount": 28373
+   "ratingCount": 28427
   },
   "games/retroarchemulator-accessibility-project": {
    "added": "2026-09-25"
@@ -1874,7 +1876,7 @@
     "Strategy"
    ],
    "rating": 98,
-   "ratingCount": 25846
+   "ratingCount": 25925
   },
   "games/rhythm-heaven-fever": {
    "added": "2026-09-26"
@@ -1914,7 +1916,7 @@
     "Strategy"
    ],
    "rating": 98,
-   "ratingCount": 212683
+   "ratingCount": 213094
   },
   "games/roller-coaster-tycoon-2": {
    "added": "2026-07-12",
@@ -1937,7 +1939,7 @@
     "Adventure"
    ],
    "rating": 97,
-   "ratingCount": 28587
+   "ratingCount": 28673
   },
   "games/scam-with-your-friends": {
    "added": "2026-11-21",
@@ -1998,7 +2000,7 @@
     "Strategy"
    ],
    "rating": 95,
-   "ratingCount": 128629
+   "ratingCount": 128666
   },
   "games/sid-meier-s-civilization-vi": {
    "added": "2026-08-04",
@@ -2009,7 +2011,7 @@
     "Strategy"
    ],
    "rating": 86,
-   "ratingCount": 278205
+   "ratingCount": 278424
   },
   "games/silence": {
    "added": "2026-03-26",
@@ -2065,8 +2067,8 @@
    "genres": [
     "RPG"
    ],
-   "rating": 94,
-   "ratingCount": 2958
+   "rating": 93,
+   "ratingCount": 3383
   },
   "games/skull-girls": {
    "added": "2025-04-03",
@@ -2077,7 +2079,7 @@
     "Action"
    ],
    "rating": 89,
-   "ratingCount": 23228
+   "ratingCount": 23230
   },
   "games/slay-the-spire": {
    "added": "2025-04-03",
@@ -2088,7 +2090,7 @@
     "Strategy"
    ],
    "rating": 97,
-   "ratingCount": 193864
+   "ratingCount": 194034
   },
   "games/slay-the-spire-2": {
    "added": "2026-03-09",
@@ -2120,7 +2122,7 @@
     "Strategy"
    ],
    "rating": 86,
-   "ratingCount": 12276
+   "ratingCount": 12292
   },
   "games/soulblaze": {
    "added": "2025-06-22",
@@ -2167,7 +2169,7 @@
     "Adventure"
    ],
    "rating": 84,
-   "ratingCount": 35725
+   "ratingCount": 35924
   },
   "games/stacklands": {
    "added": "2026-11-02",
@@ -2201,7 +2203,7 @@
     "RPG"
    ],
    "rating": 91,
-   "ratingCount": 28752
+   "ratingCount": 28770
   },
   "games/stardew-valley": {
    "added": "2025-04-03",
@@ -2213,7 +2215,7 @@
     "Simulation"
    ],
    "rating": 99,
-   "ratingCount": 908701
+   "ratingCount": 909682
   },
   "games/sticky-business": {
    "added": "2026-11-02",
@@ -2262,7 +2264,7 @@
     "Adventure"
    ],
    "rating": 81,
-   "ratingCount": 52318
+   "ratingCount": 52480
   },
   "games/street-fighter-v": {
    "added": "2026-11-02",
@@ -2310,7 +2312,7 @@
    "added": "2026-03-26",
    "source": "steam",
    "released": "2025-08-27",
-   "price": 94.99,
+   "price": 59.99,
    "genres": [
     "RPG",
     "Simulation",
@@ -2359,12 +2361,12 @@
    "added": "2026-11-21",
    "source": "steam",
    "released": "2024-01-25",
-   "price": 49.99,
+   "price": 39.99,
    "genres": [
     "Action"
    ],
    "rating": 57,
-   "ratingCount": 47033
+   "ratingCount": 47124
   },
   "games/terraria": {
    "added": "2025-11-02",
@@ -2377,7 +2379,7 @@
     "RPG"
    ],
    "rating": 98,
-   "ratingCount": 1253257
+   "ratingCount": 1254232
   },
   "games/tetris": {
    "added": "2026-11-21"
@@ -2392,7 +2394,7 @@
     "Strategy"
    ],
    "rating": 89,
-   "ratingCount": 13512
+   "ratingCount": 13514
   },
   "games/the-bazaar": {
    "added": "2026-01-28",
@@ -2410,7 +2412,9 @@
    "price": 19.99,
    "genres": [
     "Adventure"
-   ]
+   ],
+   "rating": 98,
+   "ratingCount": 4941
   },
   "games/the-elder-scrolls-iii-morrowind": {
    "added": "2026-09-25",
@@ -2421,18 +2425,18 @@
     "RPG"
    ],
    "rating": 95,
-   "ratingCount": 22547
+   "ratingCount": 22585
   },
   "games/the-elder-scrolls-v-skyrim-anniversary-edition": {
    "added": "2026-04-24",
    "source": "steam",
    "released": "2016-10-27",
-   "price": 49.99,
+   "price": 39.99,
    "genres": [
     "RPG"
    ],
    "rating": 94,
-   "ratingCount": 225639
+   "ratingCount": 226035
   },
   "games/the-last-of-us-part-i": {
    "added": "2025-04-03",
@@ -2444,7 +2448,7 @@
     "Adventure"
    ],
    "rating": 86,
-   "ratingCount": 68495
+   "ratingCount": 68857
   },
   "games/the-last-of-us-part-ii": {
    "added": "2025-04-03",
@@ -2456,7 +2460,7 @@
     "Adventure"
    ],
    "rating": 91,
-   "ratingCount": 37335
+   "ratingCount": 37648
   },
   "games/the-life-and-suffering-of-prince-jerian": {
    "added": "2026-09-22",
@@ -2516,7 +2520,7 @@
     "Adventure"
    ],
    "rating": 83,
-   "ratingCount": 16971
+   "ratingCount": 17036
   },
   "games/the-sims-2-castaway": {
    "added": "2026-12-02"
@@ -2532,7 +2536,7 @@
     "Simulation"
    ],
    "rating": 86,
-   "ratingCount": 204053
+   "ratingCount": 204231
   },
   "games/the-walking-dead-the-telltale-definitive-series": {
    "added": "2026-11-21",
@@ -2543,7 +2547,7 @@
     "Adventure"
    ],
    "rating": 96,
-   "ratingCount": 38942
+   "ratingCount": 39135
   },
   "games/the-witcher-3-wild-hunt": {
    "added": "2026-11-21",
@@ -2554,7 +2558,7 @@
     "RPG"
    ],
    "rating": 96,
-   "ratingCount": 857231
+   "ratingCount": 858718
   },
   "games/the-witcher-enhanced-edition-director-s-cut": {
    "added": "2026-12-06",
@@ -2614,7 +2618,7 @@
     "Action"
    ],
    "rating": 92,
-   "ratingCount": 11243
+   "ratingCount": 11256
   },
   "games/undertale": {
    "added": "2026-07-30",
@@ -2625,7 +2629,7 @@
     "RPG"
    ],
    "rating": 97,
-   "ratingCount": 314926
+   "ratingCount": 315311
   },
   "games/unfair-flips": {
    "added": "2026-09-22",
@@ -2675,7 +2679,7 @@
     "Strategy"
    ],
    "rating": 80,
-   "ratingCount": 1348
+   "ratingCount": 1288
   },
   "games/warhammer-40000-rogue-trader": {
    "added": "2026-09-22",
@@ -2689,7 +2693,7 @@
     "Strategy"
    ],
    "rating": 88,
-   "ratingCount": 35335
+   "ratingCount": 35522
   },
   "games/wasteland-2": {
    "added": "2026-08-04",
@@ -2724,7 +2728,7 @@
     "RPG"
    ],
    "rating": 95,
-   "ratingCount": 1034
+   "ratingCount": 1048
   },
   "games/who-wants-to-be-a-millionaire": {
    "added": "2026-01-28",
@@ -2745,8 +2749,8 @@
    "genres": [
     "Strategy"
    ],
-   "rating": 94,
-   "ratingCount": 10317
+   "rating": 95,
+   "ratingCount": 10028
   },
   "games/wizardry-the-five-ordeals": {
    "added": "2026-12-06",
@@ -2789,7 +2793,7 @@
     "Simulation"
    ],
    "rating": 95,
-   "ratingCount": 52408
+   "ratingCount": 52518
   },
   "games/xcom-enemy-unknown-and-enemy-within": {
    "added": "2026-11-02",
@@ -2800,7 +2804,7 @@
     "Strategy"
    ],
    "rating": 93,
-   "ratingCount": 40551
+   "ratingCount": 40571
   },
   "games/xcom2": {
    "added": "2026-09-22",
@@ -2811,7 +2815,7 @@
     "Strategy"
    ],
    "rating": 85,
-   "ratingCount": 80684
+   "ratingCount": 80720
   },
   "games/xmage": {
    "added": "2026-05-16"
@@ -2825,7 +2829,7 @@
     "Strategy"
    ],
    "rating": 83,
-   "ratingCount": 45164
+   "ratingCount": 45178
   },
   "games/yu-gi-oh-legacy-of-the-duelist-link-evolution": {
    "added": "2026-11-02",
@@ -2835,8 +2839,8 @@
    "genres": [
     "Simulation"
    ],
-   "rating": 82,
-   "ratingCount": 4361
+   "rating": 83,
+   "ratingCount": 3979
   },
   "games/yu-gi-oh-master-duel": {
    "added": "2025-04-03",
@@ -2874,12 +2878,12 @@
     "RPG"
    ],
    "rating": 95,
-   "ratingCount": 2681
+   "ratingCount": 2684
   },
   "ios/a-few-minutes-of-glory": {
    "added": "2026-04-02",
    "source": "apple",
-   "price": 1.99,
+   "price": 2.99,
    "released": "2019-02-04",
    "genres": [
     "Simulation",
@@ -2914,7 +2918,7 @@
     "Adventure"
    ],
    "rating": 88,
-   "ratingCount": 26984
+   "ratingCount": 27147
   },
   "ios/akari-glow-light-up-puzzles": {
    "added": "2026-08-03",
@@ -2944,7 +2948,7 @@
     "Puzzle"
    ],
    "rating": 98,
-   "ratingCount": 5886
+   "ratingCount": 5927
   },
   "ios/art-of-flora": {
    "added": "2026-04-02",
@@ -2956,7 +2960,7 @@
     "Casual"
    ],
    "rating": 97,
-   "ratingCount": 1391
+   "ratingCount": 1407
   },
   "ios/baby-adopter-and-spinoffs": {
    "added": "2026-02-24",
@@ -2968,7 +2972,7 @@
     "RPG"
    ],
    "rating": 88,
-   "ratingCount": 1989
+   "ratingCount": 1991
   },
   "ios/battlecry": {
    "added": "2026-02-24",
@@ -3004,7 +3008,7 @@
     "Simulation"
    ],
    "rating": 95,
-   "ratingCount": 1800765
+   "ratingCount": 1801246
   },
   "ios/bitlife-dogs": {
    "added": "2026-02-24",
@@ -3016,7 +3020,7 @@
     "Simulation"
    ],
    "rating": 93,
-   "ratingCount": 62792
+   "ratingCount": 62804
   },
   "ios/blackbox": {
    "added": "2026-02-24",
@@ -3028,7 +3032,7 @@
     "Trivia"
    ],
    "rating": 96,
-   "ratingCount": 110055
+   "ratingCount": 110130
   },
   "ios/cat-genome-kitten-distribution-system": {
    "added": "2026-11-02",
@@ -3063,8 +3067,8 @@
     "Simulation",
     "Strategy"
    ],
-   "rating": 97,
-   "ratingCount": 35
+   "rating": 95,
+   "ratingCount": 37
   },
   "ios/eldrum": {
    "added": "2026-02-24"
@@ -3072,7 +3076,7 @@
   "ios/evelyn-s-farm": {
    "added": "2026-08-03",
    "source": "apple",
-   "price": 1.99,
+   "price": 2.99,
    "released": "2020-01-27",
    "genres": [
     "Adventure",
@@ -3103,7 +3107,7 @@
     "Adventure"
    ],
    "rating": 94,
-   "ratingCount": 1815
+   "ratingCount": 1816
   },
   "ios/guess-the-rule-logic-puzzles": {
    "added": "2026-08-03",
@@ -3138,7 +3142,7 @@
     "Adventure"
    ],
    "rating": 96,
-   "ratingCount": 2572
+   "ratingCount": 2580
   },
   "ios/invisible-dragons": {
    "added": "2026-04-02",
@@ -3167,7 +3171,7 @@
   "ios/land-of-livia": {
    "added": "2026-04-02",
    "source": "apple",
-   "price": 6.49,
+   "price": 12.99,
    "released": "2016-09-06",
    "genres": [
     "RPG",
@@ -3203,7 +3207,7 @@
   "ios/nano-empire": {
    "added": "2026-04-02",
    "source": "apple",
-   "price": 1.99,
+   "price": 2.99,
    "released": "2015-07-03",
    "genres": [
     "Strategy",
@@ -3257,8 +3261,8 @@
     "Casual",
     "Simulation"
    ],
-   "rating": 91,
-   "ratingCount": 523
+   "rating": 92,
+   "ratingCount": 532
   },
   "ios/path-of-adventure": {
    "added": "2026-08-03",
@@ -3281,8 +3285,8 @@
     "Adventure",
     "RPG"
    ],
-   "rating": 93,
-   "ratingCount": 51
+   "rating": 94,
+   "ratingCount": 60
   },
   "ios/pet-jima-cozy-pixel-creature-collection": {
    "added": "2026-08-03",
@@ -3294,7 +3298,7 @@
     "Family"
    ],
    "rating": 93,
-   "ratingCount": 14
+   "ratingCount": 15
   },
   "ios/pixel-bowling": {
    "added": "2026-08-03",
@@ -3331,7 +3335,7 @@
     "RPG"
    ],
    "rating": 97,
-   "ratingCount": 54
+   "ratingCount": 55
   },
   "ios/quiz-king-duel": {
    "added": "2026-11-02",
@@ -3342,7 +3346,7 @@
     "Trivia"
    ],
    "rating": 91,
-   "ratingCount": 19
+   "ratingCount": 21
   },
   "ios/race-to-nowhere": {
    "added": "2026-08-03",
@@ -3377,7 +3381,7 @@
     "Simulation"
    ],
    "rating": 95,
-   "ratingCount": 100
+   "ratingCount": 102
   },
   "ios/seedship": {
    "added": "2026-04-02",
@@ -3414,7 +3418,7 @@
     "Strategy"
    ],
    "rating": 96,
-   "ratingCount": 77
+   "ratingCount": 79
   },
   "ios/six-ages-1-and-2": {
    "added": "2026-04-02",
@@ -3426,7 +3430,7 @@
     "Strategy"
    ],
    "rating": 96,
-   "ratingCount": 773
+   "ratingCount": 774
   },
   "ios/the-ensign": {
    "added": "2026-04-02",
