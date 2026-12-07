@@ -300,6 +300,7 @@ Throughout the list you might find some terms like fully accessible, mostly acce
 - [The Witcher 3: Wild Hunt](https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/), PC, with [the WitcherAccess mod](https://www.nexusmods.com/witcher3/mods/15538)) - fully accessible
 - [The Witcher: Enhanced Edition Director's Cut](https://store.steampowered.com/app/20900/The_Witcher_Enhanced_Edition_Directors_Cut/), PC, with [the Witcher Access mod](https://github.com/Lirin111/WitcherAccess/releases/tag/v1.0.0)) - fully accessible w/audio description
 - [The Wolf Among Us Remastered](https://store.steampowered.com/app/3884860/The_Wolf_Among_Us_Remastered/), PC, with [the WolfAccess mod](https://github.com/jeremdo95/WolfAmongUsAccess)) - fully accessible
+- [The World Is Wrong](https://unmboxgames.itch.io/the-world-is-wrong), PC/Android/iOS) - work in progress
 - [Time Break Chronicles](https://store.steampowered.com/app/1393500/Time_Break_Chronicles/), PC, with [the Chronophone mod](https://github.com/EarthboundPromoter/Chronophone/releases/tag/v0.9.7)) - work in progress
 - [Torment Hexus](https://store.steampowered.com/app/3238420/Torment_Hexus/), PC) - work in progress, under active development
 - [Ultra Street Fighter IV](https://store.steampowered.com/app/45760/Ultra_Street_Fighter_IV/), PC, with [the Fighting Chance mod](https://github.com/buu420/fighting-chance)) - work in progress
