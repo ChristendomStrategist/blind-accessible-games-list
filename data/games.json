@@ -85,6 +85,18 @@
   "games/3d-pinball-space-cadet": {
    "added": "2026-11-02"
   },
+  "games/8-bit-adventures-1-the-forgotten-journey-remastered-edition": {
+   "added": "2026-12-06",
+   "source": "steam",
+   "released": "2015-05-22",
+   "price": 9.99,
+   "genres": [
+    "Adventure",
+    "RPG"
+   ],
+   "rating": 91,
+   "ratingCount": 131
+  },
   "games/a-dance-of-fire-and-ice": {
    "added": "2026-02-15",
    "source": "steam",
@@ -95,6 +107,19 @@
    ],
    "rating": 94,
    "ratingCount": 80371
+  },
+  "games/a-monster-s-expedition": {
+   "added": "2026-12-06",
+   "source": "steam",
+   "released": "2020-09-10",
+   "price": 19.99,
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Strategy"
+   ],
+   "rating": 95,
+   "ratingCount": 1645
   },
   "games/a-space-for-the-unbound": {
    "added": "2026-01-03",
@@ -285,6 +310,17 @@
    ],
    "rating": 95,
    "ratingCount": 113314
+  },
+  "games/call-of-duty-4-modern-warfare": {
+   "added": "2026-12-06",
+   "source": "steam",
+   "released": "2007-11-12",
+   "price": 19.99,
+   "genres": [
+    "Action"
+   ],
+   "rating": 94,
+   "ratingCount": 22448
   },
   "games/candy-crush-saga": {
    "added": "2026-11-02"
@@ -606,6 +642,17 @@
    "rating": 93,
    "ratingCount": 119776
   },
+  "games/dissidia-final-fantasy-nt-free-edition": {
+   "added": "2026-12-06",
+   "source": "steam",
+   "released": "2019-03-12",
+   "price": 0,
+   "genres": [
+    "Action"
+   ],
+   "rating": 44,
+   "ratingCount": 3723
+  },
   "games/doki-doki-literature-club-plus": {
    "added": "2025-12-29",
    "source": "steam",
@@ -659,6 +706,18 @@
   },
   "games/dragon-quest-ix-sentinels-of-the-starry-skies": {
    "added": "2026-11-23"
+  },
+  "games/dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition": {
+   "added": "2026-12-06",
+   "source": "steam",
+   "released": "2020-12-04",
+   "price": 39.99,
+   "genres": [
+    "Adventure",
+    "RPG"
+   ],
+   "rating": 93,
+   "ratingCount": 10043
   },
   "games/dragon-warrior-1": {
    "added": "2026-04-24"
@@ -999,6 +1058,19 @@
     "Action",
     "Adventure"
    ]
+  },
+  "games/geo-mythica": {
+   "added": "2026-12-06",
+   "source": "steam",
+   "released": "2025-03-20",
+   "price": 14.99,
+   "genres": [
+    "Action",
+    "Adventure",
+    "RPG"
+   ],
+   "rating": 100,
+   "ratingCount": 31
   },
   "games/gladiator-manager": {
    "added": "2026-04-24",
@@ -2060,6 +2132,9 @@
     "Strategy"
    ]
   },
+  "games/soulcalibur-ii": {
+   "added": "2026-12-06"
+  },
   "games/soulcalibur-vi": {
    "added": "2026-11-23",
    "source": "steam",
@@ -2244,6 +2319,18 @@
   },
   "games/super-smash-bros-melee": {
    "added": "2026-11-25"
+  },
+  "games/suzerain": {
+   "added": "2026-12-06",
+   "source": "steam",
+   "released": "2020-12-04",
+   "price": 19.99,
+   "genres": [
+    "Adventure",
+    "RPG"
+   ],
+   "rating": 93,
+   "ratingCount": 9266
   },
   "games/tangledeep": {
    "added": "2026-05-16",
@@ -2469,6 +2556,18 @@
    "rating": 96,
    "ratingCount": 857231
   },
+  "games/the-witcher-enhanced-edition-director-s-cut": {
+   "added": "2026-12-06",
+   "source": "steam",
+   "released": "2008-09-19",
+   "price": 9.99,
+   "genres": [
+    "Action",
+    "RPG"
+   ],
+   "rating": 89,
+   "ratingCount": 82591
+  },
   "games/the-wolf-among-us-remastered": {
    "added": "2026-11-23",
    "source": "steam",
@@ -2645,6 +2744,17 @@
    ],
    "rating": 94,
    "ratingCount": 10317
+  },
+  "games/wizardry-the-five-ordeals": {
+   "added": "2026-12-06",
+   "source": "steam",
+   "released": "2023-10-26",
+   "price": 39.99,
+   "genres": [
+    "RPG"
+   ],
+   "rating": 85,
+   "ratingCount": 494
   },
   "games/world-empire-2027-and-spinoffs": {
    "added": "2026-03-26",
