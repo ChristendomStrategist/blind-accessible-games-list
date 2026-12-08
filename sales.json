@@ -1,5 +1,5 @@
 {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "entries": {
 "accidental/final-fantasy-xvi": {
 "percent": 0
@@ -17,8 +17,15 @@
 "games/1428-shadows-over-silesia": {
 "percent": 0
 },
+"games/8-bit-adventures-1-the-forgotten-journey-remastered-edition": {
+"percent": 0
+},
 "games/a-dance-of-fire-and-ice": {
 "percent": 0
+},
+"games/a-monster-s-expedition": {
+"percent": 70,
+"price": 5.99
 },
 "games/a-space-for-the-unbound": {
 "percent": 50,
@@ -73,6 +80,9 @@
 "percent": 50,
 "price": 1.49
 },
+"games/call-of-duty-4-modern-warfare": {
+"percent": 0
+},
 "games/chicken-police": {
 "percent": 0
 },
@@ -86,7 +96,8 @@
 "percent": 0
 },
 "games/coffee-talk": {
-"percent": 0
+"percent": 50,
+"price": 6.49
 },
 "games/conjury": {
 "percent": 0
@@ -111,7 +122,8 @@
 "percent": 0
 },
 "games/cultist-simulator": {
-"percent": 0
+"percent": 60,
+"price": 7.99
 },
 "games/cyber-punk-2077": {
 "percent": 70,
@@ -134,8 +146,7 @@
 "percent": 0
 },
 "games/deep-rock-galactic-survivor": {
-"percent": 50,
-"price": 6.49
+"percent": 0
 },
 "games/diablo-ii-resurrected": {
 "percent": 0
@@ -156,6 +167,9 @@
 "percent": 75,
 "price": 9.99
 },
+"games/dissidia-final-fantasy-nt-free-edition": {
+"percent": 0
+},
 "games/doki-doki-literature-club-plus": {
 "percent": 0
 },
@@ -166,6 +180,9 @@
 "percent": 0
 },
 "games/dragon-ball-z-kakarot": {
+"percent": 0
+},
+"games/dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition": {
 "percent": 0
 },
 "games/dressmaker": {
@@ -251,10 +268,12 @@
 "percent": 0
 },
 "games/ftl-faster-than-light": {
-"percent": 66,
-"price": 3.39
+"percent": 0
 },
 "games/gears-of-war-e-day": {
+"percent": 0
+},
+"games/geo-mythica": {
 "percent": 0
 },
 "games/gladiator-manager": {
@@ -300,12 +319,10 @@
 "percent": 0
 },
 "games/house-party": {
-"percent": 55,
-"price": 11.24
+"percent": 0
 },
 "games/injustice-2": {
-"percent": 90,
-"price": 4.99
+"percent": 0
 },
 "games/inscryption": {
 "percent": 0
@@ -326,8 +343,7 @@
 "percent": 0
 },
 "games/kingdom-two-crowns": {
-"percent": 80,
-"price": 3.99
+"percent": 0
 },
 "games/kingdoms-and-castles": {
 "percent": 0
@@ -349,8 +365,7 @@
 "price": 7.39
 },
 "games/lust-theory-season-1": {
-"percent": 69,
-"price": 5.57
+"percent": 0
 },
 "games/magic-the-gathering-arena": {
 "percent": 0
@@ -377,21 +392,21 @@
 "percent": 0
 },
 "games/moonlight-peaks": {
-"percent": 0
+"percent": 20,
+"price": 27.99
 },
 "games/mortal-kombat-1": {
-"percent": 85,
-"price": 7.49
+"percent": 0
 },
 "games/mortal-kombat-11": {
-"percent": 90,
-"price": 4.99
+"percent": 0
 },
 "games/mortal-kombat-legacy-kollection": {
 "percent": 0
 },
 "games/no-i-m-not-a-human": {
-"percent": 0
+"percent": 20,
+"price": 11.99
 },
 "games/octopath-traveler": {
 "percent": 0
@@ -431,10 +446,12 @@
 "percent": 0
 },
 "games/please-be-happy": {
-"percent": 0
+"percent": 50,
+"price": 9.99
 },
 "games/project-zomboid": {
-"percent": 0
+"percent": 40,
+"price": 14.99
 },
 "games/red-black": {
 "percent": 0
@@ -456,15 +473,13 @@
 "percent": 0
 },
 "games/rift-wizard-3": {
-"percent": 25,
-"price": 14.99
+"percent": 0
 },
 "games/rimworld": {
 "percent": 0
 },
 "games/roller-coaster-tycoon-2": {
-"percent": 75,
-"price": 2.49
+"percent": 0
 },
 "games/sally-face": {
 "percent": 0
@@ -497,10 +512,12 @@
 "price": 19.59
 },
 "games/six-ages-2-lights-going-out": {
-"percent": 0
+"percent": 35,
+"price": 16.24
 },
 "games/six-ages-ride-like-the-wind": {
-"percent": 0
+"percent": 55,
+"price": 8.99
 },
 "games/skald-against-the-black-priory": {
 "percent": 0
@@ -574,6 +591,9 @@
 "games/super-robot-wars-y": {
 "percent": 0
 },
+"games/suzerain": {
+"percent": 0
+},
 "games/tangledeep": {
 "percent": 0
 },
@@ -613,25 +633,28 @@
 "price": 5.99
 },
 "games/the-longest-journey": {
-"percent": 70,
-"price": 2.99
+"percent": 0
 },
 "games/the-lord-of-the-rings-adventure-card-game-definitive-edition": {
 "percent": 0
 },
 "games/the-quarry": {
-"percent": 90,
-"price": 6.99
+"percent": 0
 },
 "games/the-sims-4": {
 "percent": 0
 },
 "games/the-walking-dead-the-telltale-definitive-series": {
-"percent": 0
+"percent": 90,
+"price": 4.99
 },
 "games/the-witcher-3-wild-hunt": {
 "percent": 60,
 "price": 19.99
+},
+"games/the-witcher-enhanced-edition-director-s-cut": {
+"percent": 85,
+"price": 1.49
 },
 "games/the-wolf-among-us-remastered": {
 "percent": 0
@@ -677,6 +700,9 @@
 "percent": 0
 },
 "games/wingspan": {
+"percent": 0
+},
+"games/wizardry-the-five-ordeals": {
 "percent": 0
 },
 "games/world-empire-2027-and-spinoffs": {
