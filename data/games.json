@@ -196,6 +196,19 @@
    "rating": 98,
    "ratingCount": 163941
   },
+  "games/baldur-s-gate-3": {
+   "added": "2026-12-10",
+   "source": "steam",
+   "released": "2023-08-03",
+   "price": 59.99,
+   "genres": [
+    "Adventure",
+    "RPG",
+    "Strategy"
+   ],
+   "rating": 97,
+   "ratingCount": 770955
+  },
   "games/battle-brothers": {
    "added": "2026-08-04",
    "source": "steam",
@@ -324,6 +337,17 @@
   },
   "games/candy-crush-saga": {
    "added": "2026-11-02"
+  },
+  "games/capcom-fighting-collection-2": {
+   "added": "2026-12-10",
+   "source": "steam",
+   "released": "2025-05-15",
+   "price": 39.99,
+   "genres": [
+    "Action"
+   ],
+   "rating": 84,
+   "ratingCount": 596
   },
   "games/chicken-police": {
    "added": "2026-02-26",
@@ -734,6 +758,9 @@
   },
   "games/dungeons-dynasties": {
    "added": "2026-11-02"
+  },
+  "games/electro": {
+   "added": "2026-12-10"
   },
   "games/eliza": {
    "added": "2026-11-02",
@@ -1496,6 +1523,29 @@
    "rating": 95,
    "ratingCount": 7106
   },
+  "games/metal-gear-solid-delta-snake-eater": {
+   "added": "2026-12-10",
+   "source": "steam",
+   "released": "2025-08-28",
+   "price": 49.99,
+   "genres": [
+    "Action",
+    "Adventure"
+   ]
+  },
+  "games/metaphor-refantazio": {
+   "added": "2026-12-10",
+   "source": "steam",
+   "released": "2024-10-10",
+   "price": 39.99,
+   "genres": [
+    "Action",
+    "Adventure",
+    "RPG"
+   ],
+   "rating": 90,
+   "ratingCount": 26060
+  },
   "games/microsoft-flight-simulator-2020": {
    "added": "2025-12-11",
    "source": "steam",
@@ -1587,6 +1637,17 @@
    "genres": [
     "Action"
    ]
+  },
+  "games/mortal-kombat-x": {
+   "added": "2026-12-10",
+   "source": "steam",
+   "released": "2015-04-13",
+   "price": 19.99,
+   "genres": [
+    "Action"
+   ],
+   "rating": 89,
+   "ratingCount": 39872
   },
   "games/most-games-made-in-ren-py": {
    "added": "2026-06-02",
@@ -1941,6 +2002,14 @@
    "rating": 97,
    "ratingCount": 28673
   },
+  "games/samurai-shodown": {
+   "added": "2026-12-10",
+   "source": "steam",
+   "released": "2021-06-14",
+   "genres": [
+    "Action"
+   ]
+  },
   "games/scam-with-your-friends": {
    "added": "2026-11-21",
    "source": "steam",
@@ -1987,6 +2056,17 @@
    ],
    "rating": 91,
    "ratingCount": 3048
+  },
+  "games/shin-megami-tensei-iii-nocturne-hd-remaster": {
+   "added": "2026-12-10",
+   "source": "steam",
+   "released": "2021-05-20",
+   "price": 49.99,
+   "genres": [
+    "RPG"
+   ],
+   "rating": 88,
+   "ratingCount": 4483
   },
   "games/sid-meier-s-alpha-centauri": {
    "added": "2026-03-26"
@@ -2437,6 +2517,27 @@
    ],
    "rating": 94,
    "ratingCount": 226035
+  },
+  "games/the-king-of-fighters-xiii-steam-edition": {
+   "added": "2026-12-10",
+   "source": "steam",
+   "released": "2013-09-13",
+   "genres": [
+    "Action"
+   ],
+   "rating": 89,
+   "ratingCount": 10478
+  },
+  "games/the-king-of-fighters-xiv-steam-edition": {
+   "added": "2026-12-10",
+   "source": "steam",
+   "released": "2017-06-15",
+   "price": 89.99,
+   "genres": [
+    "Action"
+   ],
+   "rating": 83,
+   "ratingCount": 3373
   },
   "games/the-last-of-us-part-i": {
    "added": "2025-04-03",
