@@ -1,5 +1,5 @@
 {
-"checked": "2026-12-10",
+"checked": "2026-12-11",
 "entries": {
 "accidental/final-fantasy-xvi": {
 "percent": 0
@@ -47,6 +47,9 @@
 "games/balatro": {
 "percent": 0
 },
+"games/baldur-s-gate-3": {
+"percent": 0
+},
 "games/battle-brothers": {
 "percent": 0
 },
@@ -81,6 +84,9 @@
 "price": 1.49
 },
 "games/call-of-duty-4-modern-warfare": {
+"percent": 0
+},
+"games/capcom-fighting-collection-2": {
 "percent": 0
 },
 "games/chicken-police": {
@@ -126,8 +132,7 @@
 "price": 7.99
 },
 "games/cyber-punk-2077": {
-"percent": 70,
-"price": 17.99
+"percent": 0
 },
 "games/darkest-dungeon": {
 "percent": 0
@@ -158,7 +163,8 @@
 "percent": 0
 },
 "games/digimon-story-time-stranger": {
-"percent": 0
+"percent": 50,
+"price": 34.99
 },
 "games/digimon-world-next-order": {
 "percent": 0
@@ -177,10 +183,12 @@
 "percent": 0
 },
 "games/dragon-ball-sparking-zero": {
-"percent": 0
+"percent": 40,
+"price": 29.99
 },
 "games/dragon-ball-z-kakarot": {
-"percent": 0
+"percent": 25,
+"price": 14.99
 },
 "games/dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition": {
 "percent": 0
@@ -347,7 +355,8 @@
 "percent": 0
 },
 "games/kingdoms-and-castles": {
-"percent": 0
+"percent": 50,
+"price": 9.99
 },
 "games/koikatsu-party": {
 "percent": 0
@@ -379,6 +388,12 @@
 "games/melatonin": {
 "percent": 0
 },
+"games/metal-gear-solid-delta-snake-eater": {
+"percent": 0
+},
+"games/metaphor-refantazio": {
+"percent": 0
+},
 "games/microsoft-flight-simulator-2020": {
 "percent": 0
 },
@@ -402,6 +417,9 @@
 "percent": 0
 },
 "games/mortal-kombat-legacy-kollection": {
+"percent": 0
+},
+"games/mortal-kombat-x": {
 "percent": 0
 },
 "games/no-i-m-not-a-human": {
@@ -484,6 +502,9 @@
 "games/sally-face": {
 "percent": 0
 },
+"games/samurai-shodown": {
+"percent": 0
+},
 "games/scam-with-your-friends": {
 "percent": 20,
 "price": 7.99
@@ -495,6 +516,9 @@
 "percent": 0
 },
 "games/shank": {
+"percent": 0
+},
+"games/shin-megami-tensei-iii-nocturne-hd-remaster": {
 "percent": 0
 },
 "games/sid-meier-s-civilization-v": {
@@ -541,7 +565,8 @@
 "percent": 0
 },
 "games/soulcalibur-vi": {
-"percent": 0
+"percent": 90,
+"price": 5.99
 },
 "games/spacechem": {
 "percent": 0
@@ -587,7 +612,8 @@
 "percent": 0
 },
 "games/super-robot-wars-y": {
-"percent": 0
+"percent": 50,
+"price": 29.99
 },
 "games/suzerain": {
 "percent": 0
@@ -599,7 +625,8 @@
 "percent": 0
 },
 "games/tekken-8": {
-"percent": 0
+"percent": 40,
+"price": 23.99
 },
 "games/terraria": {
 "percent": 0
@@ -615,6 +642,13 @@
 },
 "games/the-elder-scrolls-iii-morrowind": {
 "percent": 0
+},
+"games/the-king-of-fighters-xiii-steam-edition": {
+"percent": 0
+},
+"games/the-king-of-fighters-xiv-steam-edition": {
+"percent": 85,
+"price": 13.49
 },
 "games/the-last-of-us-part-i": {
 "percent": 0
@@ -647,12 +681,10 @@
 "price": 4.99
 },
 "games/the-witcher-3-wild-hunt": {
-"percent": 60,
-"price": 19.99
+"percent": 0
 },
 "games/the-witcher-enhanced-edition-director-s-cut": {
-"percent": 85,
-"price": 1.49
+"percent": 0
 },
 "games/the-wolf-among-us-remastered": {
 "percent": 0
