@@ -1,5 +1,5 @@
 {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "entries": {
 "accidental/final-fantasy-xvi": {
 "percent": 0
@@ -170,8 +170,7 @@
 "percent": 0
 },
 "games/disco-elysium": {
-"percent": 75,
-"price": 9.99
+"percent": 0
 },
 "games/dissidia-final-fantasy-nt-free-edition": {
 "percent": 0
@@ -737,8 +736,7 @@
 "percent": 0
 },
 "games/world-empire-2027-and-spinoffs": {
-"percent": 30,
-"price": 13.99
+"percent": 0
 },
 "games/worldbox": {
 "percent": 0
