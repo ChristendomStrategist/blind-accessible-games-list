@@ -1,5 +1,5 @@
 {
-"checked": "2026-12-14",
+"checked": "2026-12-15",
 "entries": {
 "accidental/final-fantasy-xvi": {
 "percent": 0
@@ -128,8 +128,7 @@
 "percent": 0
 },
 "games/cultist-simulator": {
-"percent": 60,
-"price": 7.99
+"percent": 0
 },
 "games/cyber-punk-2077": {
 "percent": 0
@@ -406,8 +405,7 @@
 "percent": 0
 },
 "games/moonlight-peaks": {
-"percent": 20,
-"price": 27.99
+"percent": 0
 },
 "games/mortal-kombat-1": {
 "percent": 0
@@ -467,8 +465,7 @@
 "price": 9.99
 },
 "games/project-zomboid": {
-"percent": 40,
-"price": 14.99
+"percent": 0
 },
 "games/red-black": {
 "percent": 0
@@ -532,12 +529,10 @@
 "percent": 0
 },
 "games/six-ages-2-lights-going-out": {
-"percent": 35,
-"price": 16.24
+"percent": 0
 },
 "games/six-ages-ride-like-the-wind": {
-"percent": 55,
-"price": 8.99
+"percent": 0
 },
 "games/skald-against-the-black-priory": {
 "percent": 0
@@ -655,12 +650,10 @@
 "percent": 0
 },
 "games/the-life-and-suffering-of-prince-jerian": {
-"percent": 30,
-"price": 17.49
+"percent": 0
 },
 "games/the-life-and-suffering-of-sir-brante": {
-"percent": 70,
-"price": 5.99
+"percent": 0
 },
 "games/the-longest-journey": {
 "percent": 0
@@ -675,8 +668,7 @@
 "percent": 0
 },
 "games/the-walking-dead-the-telltale-definitive-series": {
-"percent": 90,
-"price": 4.99
+"percent": 0
 },
 "games/the-witcher-3-wild-hunt": {
 "percent": 0
