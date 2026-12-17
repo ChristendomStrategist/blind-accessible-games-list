@@ -2,26 +2,32 @@
 "checked": "2026-12-17",
 "entries": {
 "accidental/final-fantasy-xvi": {
-"percent": 0
+"percent": 60,
+"price": 19.99
 },
 "accidental/ninja-gaiden-3": {
-"percent": 0
+"percent": 50,
+"price": 19.99
 },
 "accidental/ninja-gaiden-4": {
-"percent": 0
+"percent": 50,
+"price": 34.99
 },
 "accidental/resident-evil-6": {
 "percent": 75,
 "price": 4.99
 },
 "games/1428-shadows-over-silesia": {
-"percent": 0
+"percent": 86,
+"price": 2.79
 },
 "games/8-bit-adventures-1-the-forgotten-journey-remastered-edition": {
-"percent": 0
+"percent": 60,
+"price": 3.99
 },
 "games/a-dance-of-fire-and-ice": {
-"percent": 0
+"percent": 25,
+"price": 4.49
 },
 "games/a-monster-s-expedition": {
 "percent": 70,
@@ -36,39 +42,48 @@
 "price": 23.99
 },
 "games/against-the-storm": {
-"percent": 0
+"percent": 90,
+"price": 2.99
 },
 "games/as-dusk-falls": {
-"percent": 0
+"percent": 75,
+"price": 7.49
 },
 "games/bad-dream-coma": {
-"percent": 0
+"percent": 75,
+"price": 2.24
 },
 "games/balatro": {
-"percent": 0
+"percent": 20,
+"price": 11.99
 },
 "games/baldur-s-gate-3": {
-"percent": 0
+"percent": 35,
+"price": 38.99
 },
 "games/battle-brothers": {
-"percent": 0
+"percent": 70,
+"price": 8.99
 },
 "games/beacon-pines": {
 "percent": 70,
 "price": 5.99
 },
 "games/beamng-drive": {
-"percent": 0
+"percent": 20,
+"price": 19.99
 },
 "games/bills-must-be-paid": {
-"percent": 20,
-"price": 5.59
+"percent": 30,
+"price": 4.89
 },
 "games/bits-and-bops": {
-"percent": 0
+"percent": 10,
+"price": 14.39
 },
 "games/blippo-plus": {
-"percent": 0
+"percent": 50,
+"price": 7.49
 },
 "games/bop-it-the-videogame": {
 "percent": 0
@@ -77,26 +92,32 @@
 "percent": 0
 },
 "games/brok-the-investigator": {
-"percent": 0
+"percent": 60,
+"price": 7.99
 },
 "games/buckshot-roulette": {
-"percent": 50,
-"price": 1.49
+"percent": 40,
+"price": 1.79
 },
 "games/call-of-duty-4-modern-warfare": {
-"percent": 0
+"percent": 50,
+"price": 9.99
 },
 "games/capcom-fighting-collection-2": {
-"percent": 0
+"percent": 50,
+"price": 19.99
 },
 "games/chicken-police": {
-"percent": 0
+"percent": 75,
+"price": 4.99
 },
 "games/citizen-sleeper": {
-"percent": 0
+"percent": 90,
+"price": 1.99
 },
 "games/citizen-sleeper-2-starward-vector": {
-"percent": 0
+"percent": 90,
+"price": 2.49
 },
 "games/clicker-heroes": {
 "percent": 0
@@ -109,75 +130,95 @@
 "percent": 0
 },
 "games/cook-serve-delicious": {
-"percent": 0
+"percent": 75,
+"price": 3.24
 },
 "games/cook-serve-delicious-2": {
-"percent": 0
+"percent": 75,
+"price": 3.74
 },
 "games/cookie-clicker": {
-"percent": 0
+"percent": 50,
+"price": 2.49
 },
 "games/crusader-kings-iii": {
-"percent": 0
+"percent": 70,
+"price": 14.99
 },
 "games/cryptmaster": {
-"percent": 0
+"percent": 35,
+"price": 16.24
 },
 "games/cult-of-the-lamb": {
-"percent": 0
+"percent": 60,
+"price": 9.99
 },
 "games/cultist-simulator": {
-"percent": 0
+"percent": 75,
+"price": 4.99
 },
 "games/cyber-punk-2077": {
-"percent": 0
+"percent": 70,
+"price": 17.99
 },
 "games/darkest-dungeon": {
-"percent": 0
+"percent": 85,
+"price": 3.74
 },
 "games/darkest-dungeon-ii": {
-"percent": 0
+"percent": 69,
+"price": 12.39
 },
 "games/date-everything": {
 "percent": 75,
-"price": 8.74
+"price": 7.49
 },
 "games/dawncaster": {
-"percent": 0
+"percent": 20,
+"price": 15.99
 },
 "games/death-and-taxes": {
-"percent": 0
+"percent": 87,
+"price": 1.68
 },
 "games/deep-rock-galactic-survivor": {
-"percent": 0
+"percent": 50,
+"price": 6.49
 },
 "games/diablo-ii-resurrected": {
-"percent": 0
+"percent": 35,
+"price": 25.99
 },
 "games/diablo-iv": {
-"percent": 0
+"percent": 40,
+"price": 29.99
 },
 "games/dicey-dungeons": {
-"percent": 0
+"percent": 75,
+"price": 3.74
 },
 "games/digimon-story-time-stranger": {
 "percent": 50,
 "price": 34.99
 },
 "games/digimon-world-next-order": {
-"percent": 0
+"percent": 84,
+"price": 9.59
 },
 "games/disco-elysium": {
-"percent": 0
+"percent": 90,
+"price": 3.99
 },
 "games/dissidia-final-fantasy-nt-free-edition": {
 "percent": 0
 },
 "games/doki-doki-literature-club-plus": {
-"percent": 0
+"percent": 30,
+"price": 10.49
 },
 "games/doom-doom-2-heretic-hexon": {
-"percent": 0
+"percent": 60,
+"price": 3.99
 },
 "games/dragon-ball-sparking-zero": {
 "percent": 40,
@@ -188,34 +229,43 @@
 "price": 14.99
 },
 "games/dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition": {
-"percent": 0
+"percent": 50,
+"price": 19.99
 },
 "games/dressmaker": {
-"percent": 0
+"percent": 20,
+"price": 11.99
 },
 "games/eliza": {
-"percent": 0
+"percent": 50,
+"price": 7.49
 },
 "games/escape-from-norwood": {
-"percent": 0
+"percent": 75,
+"price": 1.49
 },
 "games/exapunks": {
-"percent": 0
+"percent": 50,
+"price": 9.99
 },
 "games/f1-25": {
-"percent": 0
+"percent": 40,
+"price": 29.99
 },
 "games/factorio": {
 "percent": 0
 },
 "games/fallout-3": {
-"percent": 0
+"percent": 75,
+"price": 2.49
 },
 "games/fallout-4": {
-"percent": 0
+"percent": 75,
+"price": 4.99
 },
 "games/fallout-new-vegas": {
-"percent": 0
+"percent": 75,
+"price": 2.49
 },
 "games/fear-and-hunger": {
 "percent": 0
@@ -224,40 +274,51 @@
 "percent": 0
 },
 "games/final-fantasy": {
-"percent": 0
+"percent": 40,
+"price": 7.19
 },
 "games/final-fantasy-i-vi-pixel-remaster": {
-"percent": 0
+"percent": 40,
+"price": 7.19
 },
 "games/final-fantasy-ii": {
-"percent": 0
+"percent": 40,
+"price": 7.19
 },
 "games/final-fantasy-iii": {
-"percent": 0
+"percent": 40,
+"price": 10.79
 },
 "games/final-fantasy-iv": {
-"percent": 0
+"percent": 40,
+"price": 10.79
 },
 "games/final-fantasy-ix": {
-"percent": 0
+"percent": 70,
+"price": 6.29
 },
 "games/final-fantasy-resonance": {
-"percent": 0
+"percent": 10,
+"price": 44.99
 },
 "games/final-fantasy-v": {
-"percent": 0
+"percent": 40,
+"price": 10.79
 },
 "games/final-fantasy-vi": {
-"percent": 0
+"percent": 40,
+"price": 10.79
 },
 "games/final-fantasy-xii-the-zodiac-age": {
-"percent": 0
+"percent": 70,
+"price": 14.99
 },
 "games/firebird": {
 "percent": 0
 },
 "games/flamecraft": {
-"percent": 0
+"percent": 20,
+"price": 15.99
 },
 "games/folklore-fishing-demo": {
 "percent": 0
@@ -269,13 +330,16 @@
 "percent": 0
 },
 "games/forza-motorsport": {
-"percent": 0
+"percent": 60,
+"price": 27.99
 },
 "games/ftl-faster-than-light": {
-"percent": 0
+"percent": 69,
+"price": 3.09
 },
 "games/gears-of-war-e-day": {
-"percent": 0
+"percent": 30,
+"price": 48.99
 },
 "games/geo-mythica": {
 "percent": 0
@@ -284,60 +348,73 @@
 "percent": 0
 },
 "games/god-of-war-ragnarok": {
-"percent": 0
+"percent": 40,
+"price": 35.99
 },
 "games/grand-theft-auto-v-legacy": {
 "percent": 0
 },
 "games/graveyard-keeper": {
-"percent": 0
+"percent": 75,
+"price": 4.99
 },
 "games/graveyard-keeper-2": {
-"percent": 0
+"percent": 20,
+"price": 19.99
 },
 "games/grim-dawn": {
-"percent": 0
+"percent": 90,
+"price": 2.49
 },
 "games/guildrun": {
 "percent": 0
 },
 "games/hacknet": {
-"percent": 0
+"percent": 85,
+"price": 1.49
 },
 "games/hades": {
-"percent": 0
+"percent": 75,
+"price": 6.24
 },
 "games/hades-ii": {
-"percent": 0
+"percent": 40,
+"price": 17.99
 },
 "games/hand-of-fate": {
-"percent": 0
+"percent": 80,
+"price": 3.99
 },
 "games/hand-of-fate-2": {
-"percent": 0
+"percent": 80,
+"price": 5.99
 },
 "games/her-story": {
-"percent": 0
+"percent": 50,
+"price": 4.99
 },
 "games/higurashi-when-they-cry-hou": {
 "percent": 0
 },
 "games/house-party": {
-"percent": 0
+"percent": 69,
+"price": 7.74
 },
 "games/injustice-2": {
-"percent": 0
+"percent": 90,
+"price": 4.99
 },
 "games/inscryption": {
 "percent": 75,
 "price": 4.99
 },
 "games/iron-lung": {
-"percent": 0
+"percent": 55,
+"price": 3.59
 },
 "games/killer-frequency": {
 "percent": 80,
-"price": 5.99
+"price": 4.99
 },
 "games/killer-instinct": {
 "percent": 0
@@ -346,10 +423,12 @@
 "percent": 0
 },
 "games/king-of-dragon-pass": {
-"percent": 0
+"percent": 85,
+"price": 1.79
 },
 "games/kingdom-two-crowns": {
-"percent": 0
+"percent": 80,
+"price": 3.99
 },
 "games/kingdoms-and-castles": {
 "percent": 50,
@@ -365,13 +444,16 @@
 "percent": 0
 },
 "games/loco-motive": {
-"percent": 0
+"percent": 40,
+"price": 10.79
 },
 "games/luck-be-a-landlord": {
-"percent": 0
+"percent": 60,
+"price": 3.99
 },
 "games/lust-theory-season-1": {
-"percent": 0
+"percent": 75,
+"price": 4.49
 },
 "games/magic-the-gathering-arena": {
 "percent": 0
@@ -380,62 +462,80 @@
 "percent": 0
 },
 "games/marvel-vs-capcom-infinite": {
-"percent": 0
+"percent": 80,
+"price": 7.99
 },
 "games/melatonin": {
-"percent": 0
+"percent": 50,
+"price": 7.49
 },
 "games/metal-gear-solid-delta-snake-eater": {
-"percent": 0
+"percent": 40,
+"price": 29.99
 },
 "games/metaphor-refantazio": {
-"percent": 0
+"percent": 20,
+"price": 31.99
 },
 "games/microsoft-flight-simulator-2020": {
-"percent": 0
+"percent": 65,
+"price": 20.99
 },
 "games/monster-prom": {
-"percent": 0
+"percent": 80,
+"price": 2.39
 },
 "games/monster-train": {
-"percent": 0
+"percent": 80,
+"price": 4.99
 },
 "games/monster-train-2": {
-"percent": 0
+"percent": 35,
+"price": 16.24
 },
 "games/moonlight-peaks": {
-"percent": 0
+"percent": 20,
+"price": 27.99
 },
 "games/mortal-kombat-1": {
-"percent": 0
+"percent": 85,
+"price": 7.49
 },
 "games/mortal-kombat-11": {
-"percent": 0
+"percent": 90,
+"price": 4.99
 },
 "games/mortal-kombat-legacy-kollection": {
-"percent": 0
+"percent": 60,
+"price": 19.99
 },
 "games/mortal-kombat-x": {
-"percent": 0
+"percent": 80,
+"price": 3.99
 },
 "games/no-i-m-not-a-human": {
 "percent": 20,
 "price": 11.99
 },
 "games/octopath-traveler": {
-"percent": 0
+"percent": 70,
+"price": 17.99
 },
 "games/outer-wilds": {
-"percent": 0
+"percent": 50,
+"price": 12.49
 },
 "games/oxygen-not-included": {
-"percent": 0
+"percent": 70,
+"price": 7.49
 },
 "games/paralives": {
-"percent": 0
+"percent": 20,
+"price": 31.99
 },
 "games/pastel-parade": {
-"percent": 0
+"percent": 25,
+"price": 11.99
 },
 "games/path-of-exile": {
 "percent": 0
@@ -444,17 +544,20 @@
 "percent": 0
 },
 "games/persona-3-reload": {
-"percent": 0
+"percent": 70,
+"price": 17.99
 },
 "games/persona-4-golden": {
-"percent": 0
+"percent": 50,
+"price": 9.99
 },
 "games/phoenix-wright-ace-attorney-trilogy": {
 "percent": 75,
 "price": 7.49
 },
 "games/plague-inc-evolved": {
-"percent": 0
+"percent": 80,
+"price": 2.99
 },
 "games/plants-vs-zombies": {
 "percent": 0
@@ -464,13 +567,15 @@
 "price": 9.99
 },
 "games/project-zomboid": {
-"percent": 0
+"percent": 33,
+"price": 16.74
 },
 "games/red-black": {
 "percent": 0
 },
 "games/reigns": {
-"percent": 0
+"percent": 67,
+"price": 0.98
 },
 "games/resident-evil-hd-remaster": {
 "percent": 75,
@@ -480,19 +585,23 @@
 "percent": 0
 },
 "games/rhythm-doctor": {
-"percent": 0
+"percent": 25,
+"price": 14.99
 },
 "games/rift-wizard-2": {
 "percent": 0
 },
 "games/rift-wizard-3": {
-"percent": 0
+"percent": 30,
+"price": 13.99
 },
 "games/rimworld": {
-"percent": 0
+"percent": 20,
+"price": 27.99
 },
 "games/roller-coaster-tycoon-2": {
-"percent": 0
+"percent": 75,
+"price": 2.49
 },
 "games/sally-face": {
 "percent": 0
@@ -501,90 +610,114 @@
 "percent": 0
 },
 "games/scam-with-your-friends": {
-"percent": 0
+"percent": 20,
+"price": 7.99
 },
 "games/sequence-storm": {
 "percent": 0
 },
 "games/shambles-sons-of-apocalypse": {
-"percent": 0
+"percent": 55,
+"price": 8.99
 },
 "games/shank": {
-"percent": 0
+"percent": 75,
+"price": 2.49
 },
 "games/shin-megami-tensei-iii-nocturne-hd-remaster": {
-"percent": 0
+"percent": 70,
+"price": 14.99
 },
 "games/sid-meier-s-civilization-v": {
-"percent": 0
+"percent": 90,
+"price": 2.99
 },
 "games/sid-meier-s-civilization-vi": {
-"percent": 0
+"percent": 90,
+"price": 5.99
 },
 "games/silence": {
-"percent": 0
+"percent": 90,
+"price": 1.99
 },
 "games/silent-hill-f": {
-"percent": 0
+"percent": 72,
+"price": 19.59
 },
 "games/six-ages-2-lights-going-out": {
-"percent": 0
+"percent": 40,
+"price": 14.99
 },
 "games/six-ages-ride-like-the-wind": {
-"percent": 0
+"percent": 60,
+"price": 7.99
 },
 "games/skald-against-the-black-priory": {
-"percent": 0
+"percent": 55,
+"price": 6.74
 },
 "games/skull-girls": {
-"percent": 0
+"percent": 90,
+"price": 2.49
 },
 "games/slay-the-spire": {
 "percent": 75,
 "price": 6.24
 },
 "games/slay-the-spire-2": {
-"percent": 0
+"percent": 20,
+"price": 19.99
 },
 "games/slots-and-daggers": {
-"percent": 0
+"percent": 50,
+"price": 3.99
 },
 "games/songs-of-conquest": {
-"percent": 0
+"percent": 75,
+"price": 7.49
 },
 "games/soulblaze": {
-"percent": 0
+"percent": 50,
+"price": 6.99
 },
 "games/soulcalibur-vi": {
 "percent": 90,
 "price": 5.99
 },
 "games/spacechem": {
-"percent": 0
+"percent": 50,
+"price": 4.99
 },
 "games/spiderman-2": {
-"percent": 0
+"percent": 33,
+"price": 40.19
 },
 "games/stacklands": {
-"percent": 0
+"percent": 50,
+"price": 3.99
 },
 "games/star-ocean-the-second-story-r": {
-"percent": 0
+"percent": 50,
+"price": 24.99
 },
 "games/star-wars-knights-of-the-old-republic": {
-"percent": 0
+"percent": 50,
+"price": 4.99
 },
 "games/stardew-valley": {
-"percent": 0
+"percent": 40,
+"price": 8.99
 },
 "games/sticky-business": {
-"percent": 0
+"percent": 50,
+"price": 4.99
 },
 "games/stories-of-blossom": {
 "percent": 0
 },
 "games/stray-gods": {
-"percent": 0
+"percent": 50,
+"price": 14.99
 },
 "games/street-fighter-6": {
 "percent": 50,
@@ -594,10 +727,12 @@
 "percent": 0
 },
 "games/sunless-sea": {
-"percent": 0
+"percent": 66,
+"price": 6.45
 },
 "games/sunlight": {
-"percent": 0
+"percent": 50,
+"price": 1.99
 },
 "games/super-auto-pets": {
 "percent": 0
@@ -607,10 +742,12 @@
 "price": 29.99
 },
 "games/suzerain": {
-"percent": 0
+"percent": 75,
+"price": 4.99
 },
 "games/tangledeep": {
-"percent": 0
+"percent": 75,
+"price": 3.74
 },
 "games/tcg-card-shop-simulator-prologue": {
 "percent": 0
@@ -620,7 +757,8 @@
 "price": 23.99
 },
 "games/terraria": {
-"percent": 0
+"percent": 50,
+"price": 4.99
 },
 "games/the-banner-saga": {
 "percent": 0
@@ -629,85 +767,106 @@
 "percent": 0
 },
 "games/the-drifter": {
-"percent": 0
+"percent": 25,
+"price": 14.99
 },
 "games/the-elder-scrolls-iii-morrowind": {
-"percent": 0
+"percent": 75,
+"price": 3.74
 },
 "games/the-king-of-fighters-xiii-steam-edition": {
 "percent": 0
 },
 "games/the-king-of-fighters-xiv-steam-edition": {
 "percent": 85,
-"price": 13.49
+"price": 8.99
 },
 "games/the-last-of-us-part-i": {
-"percent": 0
+"percent": 50,
+"price": 29.99
 },
 "games/the-last-of-us-part-ii": {
-"percent": 0
+"percent": 33,
+"price": 33.49
 },
 "games/the-life-and-suffering-of-prince-jerian": {
-"percent": 0
+"percent": 35,
+"price": 16.24
 },
 "games/the-life-and-suffering-of-sir-brante": {
-"percent": 0
+"percent": 70,
+"price": 5.99
 },
 "games/the-longest-journey": {
-"percent": 0
+"percent": 70,
+"price": 2.99
 },
 "games/the-lord-of-the-rings-adventure-card-game-definitive-edition": {
-"percent": 0
+"percent": 75,
+"price": 4.99
 },
 "games/the-quarry": {
-"percent": 0
+"percent": 90,
+"price": 5.99
 },
 "games/the-sims-4": {
 "percent": 0
 },
 "games/the-walking-dead-the-telltale-definitive-series": {
-"percent": 0
+"percent": 90,
+"price": 4.99
 },
 "games/the-witcher-3-wild-hunt": {
-"percent": 0
+"percent": 60,
+"price": 19.99
 },
 "games/the-witcher-enhanced-edition-director-s-cut": {
-"percent": 0
+"percent": 85,
+"price": 1.49
 },
 "games/the-wolf-among-us-remastered": {
-"percent": 0
+"percent": 30,
+"price": 17.49
 },
 "games/time-break-chronicles": {
-"percent": 0
+"percent": 35,
+"price": 9.74
 },
 "games/torment-hexus": {
-"percent": 0
+"percent": 20,
+"price": 7.99
 },
 "games/ultra-street-fighter-iv": {
-"percent": 0
+"percent": 87,
+"price": 3.89
 },
 "games/undertale": {
 "percent": 80,
 "price": 1.99
 },
 "games/unfair-flips": {
-"percent": 0
+"percent": 50,
+"price": 0.99
 },
 "games/until-dawn": {
-"percent": 0
+"percent": 50,
+"price": 29.99
 },
 "games/vaudeville": {
-"percent": 0
+"percent": 75,
+"price": 4.99
 },
 "games/voice-of-cards-the-isle-dragon-roars": {
-"percent": 0
+"percent": 60,
+"price": 11.99
 },
 "games/warhammer-40000-rogue-trader": {
 "percent": 75,
 "price": 12.49
 },
 "games/wasteland-2": {
-"percent": 0
+"percent": 80,
+"price": 5.99
 },
 "games/welcome-to-the-dark-place": {
 "percent": 0
@@ -716,37 +875,45 @@
 "percent": 0
 },
 "games/who-wants-to-be-a-millionaire": {
-"percent": 0
+"percent": 90,
+"price": 2.99
 },
 "games/wingspan": {
-"percent": 0
+"percent": 90,
+"price": 1.99
 },
 "games/wizardry-the-five-ordeals": {
-"percent": 0
+"percent": 60,
+"price": 15.99
 },
 "games/world-empire-2027-and-spinoffs": {
-"percent": 0
+"percent": 30,
+"price": 13.99
 },
 "games/worldbox": {
 "percent": 0
 },
 "games/xcom-enemy-unknown-and-enemy-within": {
-"percent": 0
+"percent": 60,
+"price": 5.99
 },
 "games/xcom2": {
-"percent": 0
+"percent": 85,
+"price": 2.99
 },
 "games/yu-gi-oh-duel-links": {
 "percent": 0
 },
 "games/yu-gi-oh-legacy-of-the-duelist-link-evolution": {
-"percent": 0
+"percent": 75,
+"price": 9.99
 },
 "games/yu-gi-oh-master-duel": {
 "percent": 0
 },
 "games/zafehouse-diaries": {
-"percent": 0
+"percent": 50,
+"price": 0.99
 }
 }
 }
