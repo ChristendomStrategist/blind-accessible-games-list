@@ -1,5 +1,5 @@
 {
-"checked": "2026-12-19",
+"checked": "2026-12-20",
 "entries": {
 "accidental/final-fantasy-xvi": {
 "percent": 60,
@@ -17,6 +17,10 @@
 "percent": 75,
 "price": 4.99
 },
+"games/112-operator": {
+"percent": 80,
+"price": 4.99
+},
 "games/1428-shadows-over-silesia": {
 "percent": 86,
 "price": 2.79
@@ -24,6 +28,10 @@
 "games/8-bit-adventures-1-the-forgotten-journey-remastered-edition": {
 "percent": 60,
 "price": 3.99
+},
+"games/911-operator": {
+"percent": 90,
+"price": 1.49
 },
 "games/a-dance-of-fire-and-ice": {
 "percent": 25,
@@ -42,6 +50,10 @@
 "price": 23.99
 },
 "games/against-the-storm": {
+"percent": 90,
+"price": 2.99
+},
+"games/are-you-smarter-than-a-5th-grader": {
 "percent": 90,
 "price": 2.99
 },
@@ -94,6 +106,10 @@
 "games/brok-the-investigator": {
 "percent": 60,
 "price": 7.99
+},
+"games/broken-sword-shadow-of-the-templars-reforged": {
+"percent": 40,
+"price": 17.99
 },
 "games/buckshot-roulette": {
 "percent": 40,
@@ -160,6 +176,9 @@
 "games/cyber-punk-2077": {
 "percent": 70,
 "price": 17.99
+},
+"games/cyber-quest": {
+"percent": 0
 },
 "games/darkest-dungeon": {
 "percent": 85,
@@ -236,6 +255,10 @@
 "percent": 20,
 "price": 11.99
 },
+"games/elite-dangerous": {
+"percent": 75,
+"price": 4.99
+},
 "games/eliza": {
 "percent": 50,
 "price": 7.49
@@ -309,6 +332,10 @@
 "percent": 40,
 "price": 10.79
 },
+"games/final-fantasy-viii-remastered": {
+"percent": 60,
+"price": 7.99
+},
 "games/final-fantasy-xii-the-zodiac-age": {
 "percent": 70,
 "price": 14.99
@@ -344,6 +371,10 @@
 "games/geo-mythica": {
 "percent": 0
 },
+"games/gibbous-a-cthulhu-adventure": {
+"percent": 90,
+"price": 1.99
+},
 "games/gladiator-manager": {
 "percent": 0
 },
@@ -361,6 +392,10 @@
 "games/graveyard-keeper-2": {
 "percent": 20,
 "price": 19.99
+},
+"games/grey-hack": {
+"percent": 20,
+"price": 15.99
 },
 "games/grim-dawn": {
 "percent": 90,
@@ -524,6 +559,10 @@
 "games/outer-wilds": {
 "percent": 50,
 "price": 12.49
+},
+"games/overclocked-a-history-of-violence": {
+"percent": 90,
+"price": 1.49
 },
 "games/oxygen-not-included": {
 "percent": 70,
@@ -700,6 +739,10 @@
 "percent": 50,
 "price": 24.99
 },
+"games/star-traders-frontiers": {
+"percent": 65,
+"price": 5.24
+},
 "games/star-wars-knights-of-the-old-republic": {
 "percent": 50,
 "price": 4.99
@@ -729,6 +772,10 @@
 "games/sunless-sea": {
 "percent": 66,
 "price": 6.45
+},
+"games/sunless-skies": {
+"percent": 60,
+"price": 9.99
 },
 "games/sunlight": {
 "percent": 50,
@@ -809,6 +856,10 @@
 "percent": 90,
 "price": 5.99
 },
+"games/the-secret-of-monkey-island-special-edition": {
+"percent": 60,
+"price": 3.99
+},
 "games/the-sims-4": {
 "percent": 0
 },
@@ -827,6 +878,10 @@
 "games/the-wolf-among-us-remastered": {
 "percent": 30,
 "price": 17.49
+},
+"games/thousand-hells-the-underworld-heists": {
+"percent": 15,
+"price": 21.24
 },
 "games/time-break-chronicles": {
 "percent": 35,
