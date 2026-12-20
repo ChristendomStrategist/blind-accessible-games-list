@@ -66,6 +66,18 @@
   "accidental/the-jackbox-party-pack-series": {
    "added": "2025-12-05"
   },
+  "games/112-operator": {
+   "added": "2026-12-19",
+   "source": "steam",
+   "released": "2020-04-23",
+   "price": 24.99,
+   "genres": [
+    "Simulation",
+    "Strategy"
+   ],
+   "rating": 88,
+   "ratingCount": 5723
+  },
   "games/1428-shadows-over-silesia": {
    "added": "2025-12-05",
    "source": "steam",
@@ -96,6 +108,19 @@
    ],
    "rating": 91,
    "ratingCount": 131
+  },
+  "games/911-operator": {
+   "added": "2026-12-19",
+   "source": "steam",
+   "released": "2017-02-24",
+   "price": 14.99,
+   "genres": [
+    "Casual",
+    "Simulation",
+    "Strategy"
+   ],
+   "rating": 89,
+   "ratingCount": 14428
   },
   "games/a-dance-of-fire-and-ice": {
    "added": "2026-02-15",
@@ -157,6 +182,17 @@
   },
   "games/alt-frequencies": {
    "added": "2026-05-16"
+  },
+  "games/are-you-smarter-than-a-5th-grader": {
+   "added": "2026-12-19",
+   "source": "steam",
+   "released": "2022-08-23",
+   "price": 29.99,
+   "genres": [
+    "Casual"
+   ],
+   "rating": 65,
+   "ratingCount": 159
   },
   "games/as-dusk-falls": {
    "added": "2025-04-03",
@@ -311,6 +347,18 @@
    ],
    "rating": 97,
    "ratingCount": 1000
+  },
+  "games/broken-sword-shadow-of-the-templars-reforged": {
+   "added": "2026-12-19",
+   "source": "steam",
+   "released": "2024-09-19",
+   "price": 29.99,
+   "genres": [
+    "Adventure",
+    "Casual"
+   ],
+   "rating": 97,
+   "ratingCount": 776
   },
   "games/buckshot-roulette": {
    "added": "2026-04-02",
@@ -522,6 +570,18 @@
    ],
    "rating": 88,
    "ratingCount": 919399
+  },
+  "games/cyber-quest": {
+   "added": "2026-12-19",
+   "source": "steam",
+   "released": "2024-12-05",
+   "price": 7.99,
+   "genres": [
+    "RPG",
+    "Strategy"
+   ],
+   "rating": 100,
+   "ratingCount": 9
   },
   "games/darkest-dungeon": {
    "added": "2026-08-25",
@@ -762,6 +822,22 @@
   "games/electro": {
    "added": "2026-12-10"
   },
+  "games/elite-dangerous": {
+   "added": "2026-12-19",
+   "source": "steam",
+   "released": "2015-04-02",
+   "price": 19.99,
+   "genres": [
+    "Action",
+    "Adventure",
+    "MMO",
+    "RPG",
+    "Simulation",
+    "Strategy"
+   ],
+   "rating": 77,
+   "ratingCount": 83460
+  },
   "games/eliza": {
    "added": "2026-11-02",
    "source": "steam",
@@ -974,6 +1050,18 @@
    "rating": 92,
    "ratingCount": 4755
   },
+  "games/final-fantasy-viii-remastered": {
+   "added": "2026-12-19",
+   "source": "steam",
+   "released": "2019-09-03",
+   "price": 19.99,
+   "genres": [
+    "Adventure",
+    "RPG"
+   ],
+   "rating": 76,
+   "ratingCount": 4947
+  },
   "games/final-fantasy-xii-the-zodiac-age": {
    "added": "2026-09-25",
    "source": "steam",
@@ -1099,6 +1187,17 @@
    "rating": 100,
    "ratingCount": 31
   },
+  "games/gibbous-a-cthulhu-adventure": {
+   "added": "2026-12-19",
+   "source": "steam",
+   "released": "2019-08-07",
+   "price": 19.99,
+   "genres": [
+    "Adventure"
+   ],
+   "rating": 89,
+   "ratingCount": 2116
+  },
   "games/gladiator-manager": {
    "added": "2026-04-24",
    "source": "steam",
@@ -1159,6 +1258,19 @@
     "RPG",
     "Simulation"
    ]
+  },
+  "games/grey-hack": {
+   "added": "2026-12-19",
+   "source": "steam",
+   "released": "2017-12-14",
+   "price": 19.99,
+   "genres": [
+    "MMO",
+    "Simulation",
+    "Strategy"
+   ],
+   "rating": 90,
+   "ratingCount": 1825
   },
   "games/grim-dawn": {
    "added": "2026-10-04",
@@ -1694,6 +1806,17 @@
    ],
    "rating": 96,
    "ratingCount": 92464
+  },
+  "games/overclocked-a-history-of-violence": {
+   "added": "2026-12-19",
+   "source": "steam",
+   "released": "2015-04-03",
+   "price": 14.99,
+   "genres": [
+    "Adventure"
+   ],
+   "rating": 75,
+   "ratingCount": 108
   },
   "games/oxygen-not-included": {
    "added": "2026-03-26",
@@ -2274,6 +2397,18 @@
    "rating": 94,
    "ratingCount": 3371
   },
+  "games/star-traders-frontiers": {
+   "added": "2026-12-19",
+   "source": "steam",
+   "released": "2018-07-31",
+   "price": 14.99,
+   "genres": [
+    "RPG",
+    "Strategy"
+   ],
+   "rating": 83,
+   "ratingCount": 3691
+  },
   "games/star-wars-knights-of-the-old-republic": {
    "added": "2026-07-30",
    "source": "steam",
@@ -2285,6 +2420,9 @@
    ],
    "rating": 91,
    "ratingCount": 28810
+  },
+  "games/starcraft-brood-war": {
+   "added": "2026-12-19"
   },
   "games/stardew-valley": {
    "added": "2025-04-03",
@@ -2368,6 +2506,18 @@
    ],
    "rating": 84,
    "ratingCount": 7650
+  },
+  "games/sunless-skies": {
+   "added": "2026-12-19",
+   "source": "steam",
+   "released": "2019-01-31",
+   "price": 24.99,
+   "genres": [
+    "Adventure",
+    "RPG"
+   ],
+   "rating": 84,
+   "ratingCount": 2669
   },
   "games/sunlight": {
    "added": "2026-04-01",
@@ -2624,6 +2774,17 @@
    "rating": 83,
    "ratingCount": 17095
   },
+  "games/the-secret-of-monkey-island-special-edition": {
+   "added": "2026-12-19",
+   "source": "steam",
+   "released": "2009-07-15",
+   "price": 9.99,
+   "genres": [
+    "Adventure"
+   ],
+   "rating": 96,
+   "ratingCount": 5372
+  },
   "games/the-sims-2-castaway": {
    "added": "2026-12-02"
   },
@@ -2689,6 +2850,17 @@
   },
   "games/the-world-is-wrong": {
    "added": "2026-12-06"
+  },
+  "games/thousand-hells-the-underworld-heists": {
+   "added": "2026-12-19",
+   "source": "steam",
+   "released": "2026-09-08",
+   "price": 24.99,
+   "genres": [
+    "RPG",
+    "Simulation",
+    "Strategy"
+   ]
   },
   "games/time-break-chronicles": {
    "added": "2026-12-02",
