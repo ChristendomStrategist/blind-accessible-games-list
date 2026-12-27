@@ -1,5 +1,5 @@
 {
-"checked": "2026-12-26",
+"checked": "2026-12-27",
 "entries": {
 "accidental/final-fantasy-xvi": {
 "percent": 60,
@@ -292,7 +292,8 @@
 "price": 2.49
 },
 "games/fear-and-hunger": {
-"percent": 0
+"percent": 30,
+"price": 5.59
 },
 "games/fighting-fantasy-classics": {
 "percent": 0
