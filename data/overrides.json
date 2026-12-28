@@ -58,6 +58,7 @@
   "games/rhythm-heaven-fever": { "price": null, "priceNote": "Needs a copy of the original game.", "genres": ["Music"], "released": "2011" },
   "games/rhythm-heaven-groove": { "price": 39.99, "genres": ["Music"], "released": "2026-07-02" },
   "games/sid-meier-s-alpha-centauri": { "price": 5.99, "genres": ["Strategy"], "released": "1999" },
+  "games/sindome": { "price": 0, "genres": ["MMO", "RPG"] },
   "games/star-wars-knights-of-the-old-republic": { "steamId": 32370 },
   "games/strange-adventures-in-infinite-space": { "price": 0, "genres": ["Strategy"] },
   "games/tekken-3": { "price": null, "priceNote": "Not sold in stores. The mod uses a free fan port.", "genres": ["Action"], "released": "1997" },
