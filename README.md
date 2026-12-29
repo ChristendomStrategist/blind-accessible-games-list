@@ -55,6 +55,7 @@ Throughout the list you might find some terms like fully accessible, mostly acce
 - [Brok the Investigator](https://store.steampowered.com/app/949480/BROK_the_InvestiGator/), all platforms) - fully accessible w/audio description
 - [Broken Sword - Shadow of the Templars: Reforged](https://store.steampowered.com/app/2544110/Broken_Sword_Shadow_of_the_Templars_Reforged/), PC, with [the Broken Sword Reforged Access mod](https://github.com/Lirin111/BrokenSwordReforgedAccess)) - fully accessible w/audio description
 - [Buckshot Roulette](https://store.steampowered.com/app/2835570/Buckshot_Roulette/), PC, with [this mod](https://arctic-labs.com/buckshot-roulette-access)) - Fully accessible
+- [Burden of Command](https://store.steampowered.com/app/887490/Burden_of_Command/), PC, with [the Burden of Command Access mod](https://github.com/aradix85/burden-of-command-access)) - work in progress, under active development
 - [Call of Duty 4: Modern Warfare](https://store.steampowered.com/app/7940/Call_of_Duty_4_Modern_Warfare_2007/), PC, with [the CoD4 Access mod](https://madnessinnsmouth.com/cod4-access/)) - work in progress
 - [Capcom Fighting Collection 2](https://store.steampowered.com/app/2400430/Capcom_Fighting_Collection_2/), PC, with [the CFC2 Access mod](https://github.com/ObjectInSpace/cfc2-access/releases)) - mostly accessible
 - [Chicken Police](https://store.steampowered.com/app/1084640/Chicken_Police__Paint_it_RED/), PC, with [this mod](https://github.com/Berenion/Chicken-Police-Accessibility-Mod)) - fully accessible
